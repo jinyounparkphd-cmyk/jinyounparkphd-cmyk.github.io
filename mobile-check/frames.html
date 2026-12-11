@@ -38,6 +38,7 @@ widths.forEach(function (w) {
   f.height = single ? window.innerHeight : 460;
   f.src = '/index.html?v=' + ver;
   f.setAttribute('data-w', w);
+  if (single) f.setAttribute('scrolling', 'no');
   box.appendChild(f);
   row.appendChild(box);
   frames.push(f);
