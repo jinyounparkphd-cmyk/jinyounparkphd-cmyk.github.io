@@ -11,13 +11,20 @@
   .cap{color:#9fd;margin:0 0 4px;font-weight:700}
   iframe{border:0;display:block;background:#fff}
   pre{white-space:pre-wrap;background:#000;color:#8f8;padding:10px;margin-top:12px;font:12px/1.5 ui-monospace,monospace}
+  body.single{margin:0;padding:0;background:#fff;overflow:hidden}
+  body.single iframe{position:fixed;left:0;top:0;border:0}
 </style>
 </head>
 <body>
 <div class="row" id="row"></div>
 <pre id="out">measuring…</pre>
 <script>
-var widths = [430, 390, 375, 360, 320];
+var params = new URLSearchParams(location.search);
+var one = params.get('w');
+var widths = one ? [parseInt(one, 10)] : [430, 390, 375, 360, 320];
+var single = !!one;
+if (single) { document.body.className = 'single'; document.getElementById('out').style.display = 'none'; }
+
 var row = document.getElementById('row');
 var out = document.getElementById('out');
 var frames = [];
@@ -25,9 +32,10 @@ var ver = Date.now();
 
 widths.forEach(function (w) {
   var box = document.createElement('div');
-  box.innerHTML = '<p class="cap">' + w + 'px</p>';
+  if (!single) box.innerHTML = '<p class="cap">' + w + 'px</p>';
   var f = document.createElement('iframe');
-  f.width = w; f.height = 460;
+  f.width = w;
+  f.height = single ? window.innerHeight : 460;
   f.src = '/index.html?v=' + ver;
   f.setAttribute('data-w', w);
   box.appendChild(f);
@@ -54,14 +62,12 @@ function measure(f) {
   var doc = f.contentDocument;
   var win = f.contentWindow;
   var de = doc.documentElement;
-  var body = doc.body;
   var bar = doc.querySelector('.mobile-bar');
   var barRect = bar.getBoundingClientRect();
   var parts = [];
   parts.push(w + 'px');
   parts.push('doc.scrollWidth=' + de.scrollWidth + '/' + win.innerWidth +
     (de.scrollWidth > win.innerWidth + 1 ? ' ⚠가로넘침' : ' OK'));
-  parts.push('body.scrollWidth=' + body.scrollWidth);
   var links = bar.querySelectorAll('a');
   var overflowLinks = [];
   for (var i = 0; i < links.length; i++) {
@@ -69,16 +75,12 @@ function measure(f) {
     var label = (a.getAttribute('aria-label') || a.textContent).replace(/\s+/g, ' ').trim();
     var short = label.split(' ')[0];
     var rect = a.getBoundingClientRect();
-    var lines = 0;
     var walk = doc.createTreeWalker(a, NodeFilter.SHOW_TEXT, null);
     var n, textLines = [];
     while ((n = walk.nextNode())) {
-      var p = n.parentNode;
-      if (p.closest('small')) continue;      // small은 설계상 둘째 줄
+      if (n.parentNode.closest('small')) continue;   // small은 설계상 둘째 줄
       if (!n.textContent.trim()) continue;
-      var L = linesOf(n);
-      textLines.push(n.textContent.trim() + ':' + L);
-      if (L > lines) lines = L;
+      textLines.push(n.textContent.trim() + ':' + linesOf(n));
     }
     var over = (a.scrollWidth > a.clientWidth + 1) || (rect.right > barRect.right + 0.5) || (rect.left < barRect.left - 0.5);
     if (over) overflowLinks.push(short);
@@ -88,26 +90,22 @@ function measure(f) {
   return parts.join(' ');
 }
 
-function run() {
-  var lines = [];
-  var done = 0;
-  frames.forEach(function (f) {
-    f.addEventListener('load', function () {
-      done++;
-      if (done === frames.length) {
-        setTimeout(function () {
-          var res = [];
-          frames.forEach(function (fr) {
-            try { res.push(measure(fr)); }
-            catch (e) { res.push(fr.getAttribute('data-w') + 'px ERROR ' + e.message); }
-          });
-          out.textContent = res.join('\n');
-        }, 700);
-      }
-    });
+var done = 0;
+frames.forEach(function (f) {
+  f.addEventListener('load', function () {
+    done++;
+    if (done === frames.length && !single) {
+      setTimeout(function () {
+        var res = [];
+        frames.forEach(function (fr) {
+          try { res.push(measure(fr)); }
+          catch (e) { res.push(fr.getAttribute('data-w') + 'px ERROR ' + e.message); }
+        });
+        out.textContent = res.join('\n');
+      }, 700);
+    }
   });
-}
-run();
+});
 </script>
 </body>
 </html>
