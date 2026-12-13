@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>연구·저술 — 저서·연구논문·심리학 칼럼 | 박진윤필가족상담연구소</title>
-<meta name="description" content="박진윤 소장의 저서·공저·공역서 12권(출판사·출판연도·교보문고 링크)과 에니어그램·가족상담 연구논문 11편, 네이버 블로그 심리학 칼럼 안내.">
-<meta name="keywords" content="박진윤 저서, 박진윤 역서, 에니어그램 육아, 역동적 가족치료의 실제, 한국형에니어그램 용어사전, 식탁 위로 올라온 에니어그램, 에니어그램연구 논문, 심리학 칼럼">
+<meta name="description" content="박진윤 소장의 저서·공저·공역서 12권(출판사·출판연도·교보문고 링크)과 에니어그램·가족상담 연구논문 11편, 그리고 부부·청소년·에니어그램·상담 철학을 다룬 심리학 칼럼 4편을 홈페이지에서 바로 읽으실 수 있습니다.">
+<meta name="keywords" content="박진윤 저서, 박진윤 역서, 에니어그램 육아, 역동적 가족치료의 실제, 한국형에니어그램 용어사전, 식탁 위로 올라온 에니어그램, 에니어그램연구 논문, 심리학 칼럼, 부부 갈등, 사춘기 자녀, 에니어그램 유형">
 <meta name="author" content="박진윤">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://feelcounseling.kr/research.html">
@@ -19,7 +19,7 @@
 <meta property="og:site_name" content="박진윤필가족상담연구소">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="연구·저술 — 저서·역서·연구논문·심리학 칼럼 | 박진윤필가족상담연구소">
-<meta property="og:description" content="저서·공저·공역서 12권과 연구논문 11편, 블로그 칼럼. 출판사·출판연도와 교보문고 링크까지.">
+<meta property="og:description" content="저서·공저·공역서 12권과 연구논문 11편, 심리학 칼럼 4편. 출판사·출판연도와 교보문고 링크까지.">
 <meta property="og:url" content="https://feelcounseling.kr/research.html">
 <meta property="og:image" content="https://feelcounseling.kr/assets/room-hero-ghibli-v2.jpg">
 <meta property="og:image:alt" content="햇살이 드는 상담실 풍경을 수채화로 그린 그림">
@@ -27,7 +27,7 @@
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="연구·저술 — 저서·역서·연구논문·심리학 칼럼 | 박진윤필가족상담연구소">
-<meta name="twitter:description" content="저서·공저·공역서 12권과 연구논문 11편, 블로그 칼럼. 출판사·출판연도와 교보문고 링크까지.">
+<meta name="twitter:description" content="저서·공저·공역서 12권과 연구논문 11편, 심리학 칼럼 4편. 출판사·출판연도와 교보문고 링크까지.">
 <meta name="twitter:image" content="https://feelcounseling.kr/assets/room-hero-ghibli-v2.jpg">
 
 <style>
@@ -2017,6 +2017,263 @@ body::before{
 .cta-band .contact-line.is-naver .ico{background:#E9F8F0}
 .cta-band .contact-line.is-naver:hover{border-color:#03C75A}
 
+/* ============================================================
+   4차 보완 — 해외·줌 안내 / 사전 문의 / 문의 체크리스트 / 칼럼
+   (기존 팔레트·폰트만 사용)
+   ============================================================ */
+
+/* ===== 해외·타지역 줌(Zoom) 비대면 상담 안내 ===== */
+.zoom-card{
+  position:relative;overflow:hidden;min-width:0;
+  background:linear-gradient(142deg,var(--dusty-tint) 0%,var(--card) 48%,var(--gold-tint) 100%);
+  border:1px solid rgba(124,150,171,.30);
+  border-radius:calc(var(--radius) + 2px);
+  padding:clamp(22px,4.4vw,38px);
+  box-shadow:var(--shadow-sm);
+}
+.zoom-card::after{
+  content:"";position:absolute;right:-16%;top:-30%;width:52%;aspect-ratio:1;
+  background:radial-gradient(circle,rgba(255,252,247,.85),transparent 70%);
+  pointer-events:none;
+}
+.zoom-card > *{position:relative;z-index:1}
+.zoom-card .z-kicker{
+  display:inline-flex;align-items:center;gap:7px;
+  font-size:.72rem;letter-spacing:.16em;font-weight:600;color:var(--dusty-ink);
+  text-transform:uppercase;
+}
+.zoom-card h2{
+  margin-top:10px;
+  font-family:var(--font-display);font-weight:500;
+  font-size:clamp(1.22rem,4.2vw,1.68rem);line-height:1.45;
+  letter-spacing:-.025em;color:var(--ink);word-break:keep-all;
+}
+.zoom-card .z-lead{
+  margin-top:12px;max-width:46em;
+  font-size:.94rem;line-height:1.88;color:var(--ink-2);word-break:keep-all;
+}
+.zoom-card .z-lead strong{color:var(--ink);font-weight:600}
+.z-points{display:grid;gap:10px;margin-top:20px}
+.z-point{
+  display:flex;align-items:flex-start;gap:10px;min-width:0;
+  background:rgba(255,252,247,.74);
+  border:1px solid var(--line-2);border-radius:13px;
+  padding:13px 15px;
+  font-size:.87rem;line-height:1.72;color:var(--ink-2);word-break:keep-all;
+}
+.z-point svg{flex:none;margin-top:3px;color:var(--dusty-deep)}
+.z-point b{color:var(--ink);font-weight:600}
+@media (min-width:820px){.z-points{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+.z-ways{
+  display:grid;gap:8px 22px;margin-top:20px;padding-top:18px;
+  border-top:1px solid rgba(124,150,171,.26);
+  font-size:.88rem;color:var(--ink-2);
+}
+.z-ways .zw{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 9px;min-width:0}
+.z-ways .zw-k{
+  flex:none;font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ink-3);font-weight:600;
+}
+.z-ways a{color:var(--forest);font-weight:600;border-bottom:1px solid var(--gold-soft);word-break:break-all}
+.z-ways a:hover{color:var(--lavender-ink)}
+@media (min-width:820px){.z-ways{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* ===== 가벼운 마음 정리 (사전 문의 안내) ===== */
+.note-card{
+  background:var(--card);border:1px solid var(--line);
+  border-radius:calc(var(--radius) + 2px);
+  padding:clamp(22px,4.4vw,36px);
+  box-shadow:var(--shadow-sm);min-width:0;
+}
+.note-card .n-kicker{
+  font-size:.72rem;letter-spacing:.16em;font-weight:600;color:var(--gold-ink);
+  text-transform:uppercase;
+}
+.note-card h2,.note-card h3{
+  margin-top:9px;
+  font-family:var(--font-display);font-weight:500;
+  font-size:clamp(1.2rem,4.2vw,1.6rem);line-height:1.45;
+  letter-spacing:-.025em;color:var(--ink);word-break:keep-all;
+}
+.note-card .n-lead{
+  margin-top:11px;max-width:44em;
+  font-size:.93rem;line-height:1.88;color:var(--ink-2);word-break:keep-all;
+}
+.n-list{
+  display:grid;gap:9px 18px;margin-top:20px;
+  padding-top:18px;border-top:1px solid var(--line-2);
+}
+.n-list .ni{display:flex;align-items:flex-start;gap:9px;min-width:0}
+.n-list .ni-k{
+  flex:none;display:inline-flex;align-items:center;justify-content:center;
+  width:20px;height:20px;border-radius:50%;margin-top:2px;
+  background:var(--sage-soft);color:var(--forest);
+  font-size:.7rem;font-weight:600;font-variant-numeric:tabular-nums;
+}
+.n-list .ni-t{font-size:.88rem;line-height:1.7;color:var(--ink-2);word-break:keep-all}
+.n-list .ni-t b{display:block;color:var(--ink);font-weight:600;font-size:.9rem;line-height:1.5}
+.n-list .ni-t span{display:block;color:var(--ink-3);font-size:.83rem;line-height:1.6;margin-top:1px}
+@media (min-width:700px){.n-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1000px){.n-list{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+.ch-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:22px}
+.ch-card{
+  display:grid;justify-items:center;gap:6px;min-width:0;
+  text-align:center;padding:17px 12px 16px;
+  background:var(--paper);border:1px solid var(--line-2);border-radius:15px;
+  transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;
+}
+.ch-card:hover{transform:translateY(-2px);border-color:rgba(158,143,178,.55);box-shadow:var(--shadow-sm)}
+.ch-card .ci{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:34px;height:34px;border-radius:50%;
+  background:var(--dusty-tint);color:var(--dusty-ink);
+}
+.ch-card.is-sms .ci{background:var(--tint-rose);color:var(--rose-ink)}
+.ch-card.is-mail .ci{background:var(--sage-soft);color:var(--forest)}
+.ch-card.is-kakao .ci{background:#FEE500;color:#3C1E1E}
+.ch-card .ch-k{
+  font-size:.7rem;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-3);
+}
+.ch-card .ch-v{
+  font-family:var(--font-display);font-size:.92rem;line-height:1.45;
+  color:var(--forest);word-break:keep-all;
+}
+.ch-card .ch-s{font-size:.78rem;line-height:1.5;color:var(--ink-3);word-break:keep-all}
+@media (min-width:900px){.ch-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+.note-fine{
+  margin-top:16px;font-size:.79rem;line-height:1.7;color:var(--ink-3);word-break:keep-all;
+}
+.note-fine a{color:var(--forest);border-bottom:1px solid var(--gold-soft)}
+
+/* ===== 기관·학교 문의 체크리스트 ===== */
+.check-card{
+  background:var(--card);border:1px solid var(--line-2);
+  border-left:3px solid var(--lavender);
+  border-radius:16px;
+  padding:clamp(20px,4vw,30px);min-width:0;
+  box-shadow:var(--shadow-sm);
+}
+.check-card .c-kicker{
+  font-size:.72rem;letter-spacing:.16em;font-weight:600;color:var(--gold-ink);
+  text-transform:uppercase;
+}
+.check-card h3{
+  margin-top:8px;font-family:var(--font-display);font-weight:600;
+  font-size:clamp(1.06rem,3.6vw,1.26rem);line-height:1.5;
+  letter-spacing:-.02em;color:var(--ink);word-break:keep-all;
+}
+.check-card .c-lead{
+  margin-top:10px;font-size:.9rem;line-height:1.85;color:var(--ink-2);word-break:keep-all;
+}
+.check-card .c-lead b{color:var(--ink);font-weight:600}
+.check-list{margin-top:18px;counter-reset:ck;display:grid;gap:12px}
+.check-list li{
+  position:relative;padding-left:34px;counter-increment:ck;
+  font-size:.89rem;line-height:1.78;color:var(--ink-2);word-break:keep-all;
+}
+.check-list li::before{
+  content:counter(ck,decimal-leading-zero);
+  position:absolute;left:0;top:1px;
+  display:inline-flex;align-items:center;justify-content:center;
+  width:23px;height:23px;border-radius:50%;
+  background:var(--gold-tint);color:var(--gold-ink);
+  font-size:.68rem;font-weight:600;font-variant-numeric:tabular-nums;
+}
+.check-list li b{display:block;color:var(--ink);font-weight:600}
+.check-list li span{color:var(--ink-3);font-size:.85rem}
+@media (min-width:820px){.check-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 26px}}
+
+/* ===== 안내서 PDF 내려받기 ===== */
+.dl-box{
+  display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;
+  margin-top:22px;padding:18px 20px;
+  background:var(--gold-tint);border:1px solid rgba(179,156,125,.42);
+  border-radius:16px;min-width:0;
+}
+.dl-box .dl-ico{
+  flex:none;display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;border-radius:12px;
+  background:rgba(255,252,247,.92);color:var(--gold-ink);
+  box-shadow:var(--shadow-sm);
+}
+.dl-box .dl-txt{min-width:0;flex:1 1 15em}
+.dl-box .dl-k{
+  display:block;font-size:.72rem;letter-spacing:.14em;font-weight:600;
+  color:var(--gold-ink);text-transform:uppercase;
+}
+.dl-box .dl-t{
+  display:block;margin-top:3px;font-family:var(--font-display);
+  font-size:.98rem;line-height:1.55;color:var(--ink);word-break:keep-all;
+}
+.dl-box .dl-s{display:block;margin-top:3px;font-size:.8rem;color:var(--ink-3)}
+.btn-dl{
+  display:inline-flex;align-items:center;gap:8px;flex:none;
+  padding:12px 20px;border-radius:999px;
+  background:var(--forest);color:#fff;font-size:.88rem;font-weight:600;
+  box-shadow:var(--shadow-sm);
+  transition:transform .2s ease,background .2s ease;
+}
+.btn-dl:hover{transform:translateY(-2px);background:var(--forest-deep);color:#fff}
+.btn-dl svg{flex:none}
+
+/* ===== 칼럼 ===== */
+.col-list{display:grid;gap:14px;margin-top:26px;min-width:0}
+.col-card{
+  background:var(--card);border:1px solid var(--line-2);
+  border-radius:var(--radius);box-shadow:var(--shadow-sm);
+  overflow:hidden;min-width:0;
+}
+.col-card[open]{border-color:rgba(158,143,178,.42)}
+.col-card summary{
+  display:grid;gap:7px;padding:20px 22px;cursor:pointer;list-style:none;
+  position:relative;padding-right:52px;
+}
+.col-card summary::-webkit-details-marker{display:none}
+.col-card summary:hover{background:rgba(241,235,246,.32)}
+.col-tag{
+  display:inline-flex;align-items:center;width:fit-content;
+  padding:4px 11px;border-radius:999px;
+  background:var(--lavender-tint);color:var(--lavender-ink);
+  font-size:.72rem;font-weight:600;letter-spacing:.02em;
+}
+.col-title{
+  font-family:var(--font-display);font-weight:600;
+  font-size:clamp(1rem,3.4vw,1.14rem);line-height:1.6;
+  letter-spacing:-.02em;color:var(--ink);word-break:keep-all;
+}
+.col-sum{
+  font-size:.88rem;line-height:1.8;color:var(--ink-3);word-break:keep-all;
+}
+.col-card .chev{
+  position:absolute;right:20px;top:24px;color:var(--ink-3);
+  transition:transform .25s ease;
+}
+.col-card[open] .chev{transform:rotate(180deg)}
+.col-more{
+  display:inline-flex;align-items:center;gap:5px;margin-top:2px;
+  font-size:.8rem;font-weight:600;color:var(--forest);
+}
+.col-body{padding:0 22px 22px;border-top:1px solid var(--line-2);margin-top:2px}
+.col-body > p{
+  margin-top:14px;font-size:.92rem;line-height:1.95;color:var(--ink-2);word-break:keep-all;
+}
+.col-body > p:first-child{margin-top:16px}
+.col-author{
+  margin-top:16px;font-size:.8rem;color:var(--ink-3);
+}
+.col-cta{
+  margin-top:18px;padding:15px 17px;
+  background:var(--paper-2);border-radius:12px;
+  font-size:.87rem;line-height:1.8;color:var(--ink-2);word-break:keep-all;
+}
+.col-cta b{display:block;font-family:var(--font-display);font-size:.92rem;color:var(--forest);margin-bottom:4px}
+.col-cta .go{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:8px}
+.col-cta a{color:var(--forest);font-weight:600;border-bottom:1px solid var(--gold-soft)}
+.col-cta a:hover{color:var(--lavender-ink)}
+
 </style>
 </head>
 <body>
@@ -2337,12 +2594,111 @@ body::before{
         <p class="sec-num">03 — Columns</p>
         <h2 id="columnsTitle">심리학 칼럼</h2>
         <p class="sec-desc">
-          관계·부부·가족·에니어그램 주제의 글을 네이버 블로그에 연재합니다.
-          새로 쓴 글은 블로그에서 가장 먼저 만나 보실 수 있습니다.
+          관계·부부·가족·에니어그램을 주제로 쓴 글 네 편을 홈페이지에서 바로 읽으실 수 있게 모았습니다.
+          제목을 누르면 본문이 펼쳐집니다. 새로 쓴 글은 네이버 블로그에 먼저 올립니다.
         </p>
       </div>
 
-      <div class="link-grid reveal">
+      <div class="col-list">
+        <details class="col-card reveal" open>
+          <summary>
+            <span class="col-tag">부부·관계</span>
+            <span class="col-title">같은 말로 계속 부딪히는 부부, 마음이 식어서가 아니라 ‘기질의 언어’가 다릅니다</span>
+            <span class="col-sum">같은 사건, 같은 말다툼처럼 보여도 두 사람이 주고받는 ‘마음의 언어’가 다를 때가 많습니다.</span>
+            <span class="col-more">전문 읽기</span>
+            <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="col-body">
+            <p>상담실에서 부부를 마주할 때 가장 자주 듣는 말이 있습니다. “어제는 분명히 화해했는데, 오늘은 또 똑같은 일로 다투고 있어요.” 겉으로 보기엔 같은 사건, 같은 말다툼처럼 보이지만 자세히 들여다보면 두 사람이 주고받는 ‘마음의 언어’가 서로 다른 경우가 많습니다.</p>
+            <p>누군가는 갈등 앞에서 빠르게 결론을 내리고 정리해야 마음이 놓이고, 누군가는 감정이 충분히 가라앉고 이해받았다는 느낌이 들 때까지 시간이 필요합니다. 또 어떤 이는 상황을 논리적으로 짚어내며 문제를 해결하려 애쓰지만, 상대는 그 말 속에서 자신의 마음이 뒷전이 된 듯한 서운함을 느끼기도 합니다. 옳고 그름의 문제가 아니라, 각자가 살아오며 익힌 기질과 대처 방식의 차이에서 비롯되는 일입니다.</p>
+            <p>부부 상담은 “누가 더 맞고 틀렸는가”를 가리는 자리가 아닙니다. 두 사람 사이에 놓인 오해와 방어의 막을 한 꺼풀씩 걷어 내고, 각자의 자리에서 어떤 마음으로 그 말을 건넸는지를 함께 읽어 가는 과정입니다. 상대의 행동 뒤에 숨은 본심을 조금만 다르게 읽게 되어도, 반복되던 대화의 흐름은 천천히 바뀌기 시작합니다.</p>
+            <p>오늘 두 분 사이에 잠시 멈춰 선 대화가 있다면, 상대가 내뱉은 단어보다 그 말이 나오기 직전의 마음을 한 번쯤 떠올려 보셔도 좋습니다. 관계는 거창한 결심보다, 서로의 다름을 다시 바라보려는 작은 멈춤에서 다시 움직입니다.</p>
+            <p class="col-author">박진윤 · 박진윤필가족상담연구소 소장, 교육학 박사(상담 전공)</p>
+            <div class="col-cta">
+              <b>함께 나누고 싶으시다면</b>
+              반복되는 부부 갈등과 대화의 막힘을 1급 부부상담전문가·슈퍼바이저와 함께 차분히 살펴보세요. 서로의 기질을 이해하는 에니어그램 성격유형검사 및 MBTI 커플 성격차이검사도 함께 진행합니다.
+              <span class="go">
+              <a href="counseling.html#couple">부부·커플 상담 안내 보기 →</a>
+              <a href="counseling.html#pre-inquiry">가벼운 마음 정리(사전 문의) 남기기 →</a>
+              </span>
+            </div>
+          </div>
+        </details>
+        <details class="col-card reveal">
+          <summary>
+            <span class="col-tag">청소년·부모</span>
+            <span class="col-title">사춘기 자녀에게 조언이 잔소리로 들릴 때, 부모가 먼저 멈춰야 할 한 가지</span>
+            <span class="col-sum">아이를 향한 진심이 잔소리로 번역되는 순간, 부모가 먼저 내려놓을 것이 하나 있습니다.</span>
+            <span class="col-more">전문 읽기</span>
+            <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="col-body">
+            <p>부모님들이 상담실에 오실 때면 늘 먼저 미안해하십니다. “다 아이 잘되라고 하는 말인데, 왜 이렇게 엇나가기만 할까요.” 아이를 향한 마음만큼은 누구보다 진심이기에, 아이가 문을 닫거나 날카롭게 반응할 때 부모의 상심은 더욱 깊어집니다.</p>
+            <p>사춘기는 아이가 부모의 품에서 조금씩 떨어져 ‘나’라는 독립된 존재를 세워 가는 시기입니다. 이 시기에는 부모의 조언이 ‘도움’으로 들리기보다, 아직 스스로 서 보기도 전에 방향을 지시받는 느낌으로 받아들여질 때가 많습니다. 특히 자녀의 타고난 기질이나 에니어그램적 성향과 부모의 양육 방식이 어긋나면, 선의로 건넨 말이 의도치 않게 압박이나 잔소리로 번역되곤 합니다.</p>
+            <p>그럴 때 부모님께 권해 드리는 첫걸음은 ‘바로잡으려는 마음’을 한 발짝 뒤로 물리고 ‘이해하려는 시선’으로 머무는 것입니다. 아이가 왜 그렇게 반응했는지, 지금 어떤 감정에 사로잡혀 있는지를 서두르지 않고 지켜봐 주는 것만으로도 아이 안의 긴장은 조금씩 풀립니다.</p>
+            <p>아이와 말이 통하지 않는다고 느껴질수록, 부모님 스스로가 얼마나 지치고 애써 왔는지도 함께 살펴야 합니다. 부모의 마음이 숨을 고를 때, 비로소 아이의 말도 다시 들리기 시작합니다.</p>
+            <p class="col-author">박진윤 · 박진윤필가족상담연구소 소장, 교육학 박사(상담 전공)</p>
+            <div class="col-cta">
+              <b>자녀와의 대화가 어디서 멈추는지</b>
+              사춘기 자녀와의 갈등은 부모-자녀의 기질 차이를 함께 보면 조금 더 선명해집니다. 청소년·부모 상담과 에니어그램 성격유형검사로 서로의 언어를 찾아볼 수 있습니다.
+              <span class="go">
+              <a href="counseling.html#youth">청소년·부모 상담 안내 보기 →</a>
+              <a href="counseling.html#pre-inquiry">가벼운 마음 정리(사전 문의) 남기기 →</a>
+              </span>
+            </div>
+          </div>
+        </details>
+        <details class="col-card reveal">
+          <summary>
+            <span class="col-tag">에니어그램</span>
+            <span class="col-title">에니어그램 9가지 유형은 성격을 가두는 틀이 아니라, 나를 이해하는 지도입니다</span>
+            <span class="col-sum">유형으로 사람을 나누는 잣대가 아니라, 나와 타인을 입체적으로 이해하는 지도로 씁니다.</span>
+            <span class="col-more">전문 읽기</span>
+            <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="col-body">
+            <p>에니어그램을 처음 접하시는 분들 중에는 “유형으로 사람을 나누면 오히려 편견이 생기지 않을까요?”라고 물으시는 경우가 있습니다. 참 좋은 질문입니다. 에니어그램이 사람을 정해진 상자 안에 가두는 도구로 쓰인다면, 그것은 본래의 뜻을 잃은 것입니다.</p>
+            <p>한국형 에니어그램과 상담 현장에서 바라보는 아홉 가지 유형은, 우리가 세상과 관계를 마주할 때 주로 기대는 심리적 습관과 핵심 동기, 그리고 스트레스 속에서 흔들리는 지점을 비추는 거울이자 지도입니다. 같은 상황에서도 왜 어떤 사람은 책임을 짊어지려 하고, 어떤 사람은 조화를 지키려 애쓰며, 또 어떤 사람은 깊이 생각하거나 새로운 가능성을 찾아 나서는지를 차분히 이해하게 해 줍니다.</p>
+            <p>나를 안다는 것은 곧 내 안의 강점과 함께, 나도 모르게 반복하던 방어 방식을 알아차리는 일입니다. 그 알아차림이 생길 때 우리는 자동적인 반응에서 한 걸음 물러나, 지금 나에게 정말 필요한 선택을 할 수 있게 됩니다.</p>
+            <p>에니어그램은 타인을 평가하기 위한 잣대가 아니라, 나와 타인을 조금 더 너그럽고 입체적으로 이해하기 위한 따뜻한 언어입니다.</p>
+            <p class="col-author">박진윤 · 박진윤필가족상담연구소 소장, 교육학 박사(상담 전공)</p>
+            <div class="col-cta">
+              <b>내 유형을 함께 읽어 보시겠어요</b>
+              한국형 에니어그램 성격유형검사와 해석상담 50분으로 강점과 반복되는 반응 패턴을 함께 살펴봅니다. 해외·지방에서도 줌(Zoom) 비대면으로 진행할 수 있습니다.
+              <span class="go">
+              <a href="counseling.html#tests">에니어그램·심리검사 안내 보기 →</a>
+              <a href="training.html#enneagram">에니어그램 교육·특강 →</a>
+              </span>
+            </div>
+          </div>
+        </details>
+        <details class="col-card reveal">
+          <summary>
+            <span class="col-tag">상담 공간·철학</span>
+            <span class="col-title">답이 넘쳐나는 시대, 왜 사람은 여전히 ‘함께 머물러 주는 한 사람’을 찾을까요</span>
+            <span class="col-sum">정보는 넘치는데 마음이 놓이지 않는 이유, 그리고 상담실이 지키는 한 가지.</span>
+            <span class="col-more">전문 읽기</span>
+            <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="col-body">
+            <p>요즘은 손안의 화면만 열어도 수많은 정보와 조언, 해결책이 순식간에 쏟아집니다. 그럼에도 불구하고 많은 분들이 여전히 상담실 문을 두드립니다. 머리로 아는 것과 마음이 실제로 놓이는 것 사이에는 깊은 거리가 있기 때문입니다.</p>
+            <p>혼자서 오래 버티다 보면 마음이 지쳐 무엇부터 정리해야 할지조차 흐릿해집니다. 그때 필요한 것은 성급한 정답이나 훈계보다, 내 이야기를 서두르지 않고 끝까지 들어 주는 안전한 자리입니다. 누군가 내 감정을 판단하지 않고 있는 그대로 받아 줄 때, 비로소 마음속에 엉켜 있던 실타래가 조금씩 풀립니다.</p>
+            <p>박진윤필가족상담연구소의 이름에 담긴 ‘필(必·Feel)’에는 내담자의 마음을 먼저 깊이 느끼겠다는 태도와, 오늘의 마음이 내일의 삶에서 실질적인 변화로 이어지도록 끝까지 함께하겠다는 약속이 담겨 있습니다.</p>
+            <p>상담실의 조명을 낮추고 차 한 잔의 여백을 두는 이유도 같습니다. 분주한 일상에서 잠시 벗어나, 자신의 마음을 있는 그대로 내려놓을 수 있는 시간이 한 사람에게, 그리고 한 가족에게 새로운 시작이 되기를 바랍니다.</p>
+            <p class="col-author">박진윤 · 박진윤필가족상담연구소 소장, 교육학 박사(상담 전공)</p>
+            <div class="col-cta">
+              <b>이야기를 꺼내 놓을 자리</b>
+              다산동 상담실에서의 대면 상담과 줌(Zoom) 비대면 상담 모두 예약제로 진행합니다. 30년 이상의 상담·교육 경험을 바탕으로, 한 사람의 이야기를 끝까지 듣는 데 시간을 씁니다.
+              <span class="go">
+              <a href="index.html#director">소장·상담 공간 보기 →</a>
+              <a href="counseling.html">심리상담 안내 보기 →</a>
+              </span>
+            </div>
+          </div>
+        </details>
+      </div>
+
+      <div class="link-grid reveal" style="margin-top:22px">
         <a class="link-card" href="https://blog.naver.com/bomnaeum97" target="_blank" rel="noopener">
           <span class="lc-txt">
             <span class="lc-k">Naver Blog</span>

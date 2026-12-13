@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>전문가교육 — 상담자 슈퍼비전·에니어그램 교육·기관 의뢰 | 박진윤필가족상담연구소</title>
-<meta name="description" content="상담자 개인·집단 슈퍼비전(50분 80,000원), 한국형에니어그램 교육과 특강, 기관·학교 교육 의뢰 절차 안내. 박진윤필가족상담연구소, 문의 010-5965-3175.">
+<meta name="description" content="상담자 개인·집단 슈퍼비전(50분 80,000원), 한국형에니어그램 교육과 특강, 기관·학교 교육 의뢰 절차 안내. 소장 프로필·강의·슈퍼비전 안내서 PDF 내려받기. 박진윤필가족상담연구소, 문의 010-5965-3175.">
 <meta name="keywords" content="상담자 슈퍼비전, 에니어그램 교육, 에니어그램 특강, 기관 교육, 부모교육, 교직원 연수, 박진윤">
 <meta name="author" content="박진윤">
 <meta name="robots" content="index, follow">
@@ -2017,6 +2017,263 @@ body::before{
 .cta-band .contact-line.is-naver .ico{background:#E9F8F0}
 .cta-band .contact-line.is-naver:hover{border-color:#03C75A}
 
+/* ============================================================
+   4차 보완 — 해외·줌 안내 / 사전 문의 / 문의 체크리스트 / 칼럼
+   (기존 팔레트·폰트만 사용)
+   ============================================================ */
+
+/* ===== 해외·타지역 줌(Zoom) 비대면 상담 안내 ===== */
+.zoom-card{
+  position:relative;overflow:hidden;min-width:0;
+  background:linear-gradient(142deg,var(--dusty-tint) 0%,var(--card) 48%,var(--gold-tint) 100%);
+  border:1px solid rgba(124,150,171,.30);
+  border-radius:calc(var(--radius) + 2px);
+  padding:clamp(22px,4.4vw,38px);
+  box-shadow:var(--shadow-sm);
+}
+.zoom-card::after{
+  content:"";position:absolute;right:-16%;top:-30%;width:52%;aspect-ratio:1;
+  background:radial-gradient(circle,rgba(255,252,247,.85),transparent 70%);
+  pointer-events:none;
+}
+.zoom-card > *{position:relative;z-index:1}
+.zoom-card .z-kicker{
+  display:inline-flex;align-items:center;gap:7px;
+  font-size:.72rem;letter-spacing:.16em;font-weight:600;color:var(--dusty-ink);
+  text-transform:uppercase;
+}
+.zoom-card h2{
+  margin-top:10px;
+  font-family:var(--font-display);font-weight:500;
+  font-size:clamp(1.22rem,4.2vw,1.68rem);line-height:1.45;
+  letter-spacing:-.025em;color:var(--ink);word-break:keep-all;
+}
+.zoom-card .z-lead{
+  margin-top:12px;max-width:46em;
+  font-size:.94rem;line-height:1.88;color:var(--ink-2);word-break:keep-all;
+}
+.zoom-card .z-lead strong{color:var(--ink);font-weight:600}
+.z-points{display:grid;gap:10px;margin-top:20px}
+.z-point{
+  display:flex;align-items:flex-start;gap:10px;min-width:0;
+  background:rgba(255,252,247,.74);
+  border:1px solid var(--line-2);border-radius:13px;
+  padding:13px 15px;
+  font-size:.87rem;line-height:1.72;color:var(--ink-2);word-break:keep-all;
+}
+.z-point svg{flex:none;margin-top:3px;color:var(--dusty-deep)}
+.z-point b{color:var(--ink);font-weight:600}
+@media (min-width:820px){.z-points{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+.z-ways{
+  display:grid;gap:8px 22px;margin-top:20px;padding-top:18px;
+  border-top:1px solid rgba(124,150,171,.26);
+  font-size:.88rem;color:var(--ink-2);
+}
+.z-ways .zw{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 9px;min-width:0}
+.z-ways .zw-k{
+  flex:none;font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ink-3);font-weight:600;
+}
+.z-ways a{color:var(--forest);font-weight:600;border-bottom:1px solid var(--gold-soft);word-break:break-all}
+.z-ways a:hover{color:var(--lavender-ink)}
+@media (min-width:820px){.z-ways{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* ===== 가벼운 마음 정리 (사전 문의 안내) ===== */
+.note-card{
+  background:var(--card);border:1px solid var(--line);
+  border-radius:calc(var(--radius) + 2px);
+  padding:clamp(22px,4.4vw,36px);
+  box-shadow:var(--shadow-sm);min-width:0;
+}
+.note-card .n-kicker{
+  font-size:.72rem;letter-spacing:.16em;font-weight:600;color:var(--gold-ink);
+  text-transform:uppercase;
+}
+.note-card h2,.note-card h3{
+  margin-top:9px;
+  font-family:var(--font-display);font-weight:500;
+  font-size:clamp(1.2rem,4.2vw,1.6rem);line-height:1.45;
+  letter-spacing:-.025em;color:var(--ink);word-break:keep-all;
+}
+.note-card .n-lead{
+  margin-top:11px;max-width:44em;
+  font-size:.93rem;line-height:1.88;color:var(--ink-2);word-break:keep-all;
+}
+.n-list{
+  display:grid;gap:9px 18px;margin-top:20px;
+  padding-top:18px;border-top:1px solid var(--line-2);
+}
+.n-list .ni{display:flex;align-items:flex-start;gap:9px;min-width:0}
+.n-list .ni-k{
+  flex:none;display:inline-flex;align-items:center;justify-content:center;
+  width:20px;height:20px;border-radius:50%;margin-top:2px;
+  background:var(--sage-soft);color:var(--forest);
+  font-size:.7rem;font-weight:600;font-variant-numeric:tabular-nums;
+}
+.n-list .ni-t{font-size:.88rem;line-height:1.7;color:var(--ink-2);word-break:keep-all}
+.n-list .ni-t b{display:block;color:var(--ink);font-weight:600;font-size:.9rem;line-height:1.5}
+.n-list .ni-t span{display:block;color:var(--ink-3);font-size:.83rem;line-height:1.6;margin-top:1px}
+@media (min-width:700px){.n-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1000px){.n-list{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+.ch-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:22px}
+.ch-card{
+  display:grid;justify-items:center;gap:6px;min-width:0;
+  text-align:center;padding:17px 12px 16px;
+  background:var(--paper);border:1px solid var(--line-2);border-radius:15px;
+  transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;
+}
+.ch-card:hover{transform:translateY(-2px);border-color:rgba(158,143,178,.55);box-shadow:var(--shadow-sm)}
+.ch-card .ci{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:34px;height:34px;border-radius:50%;
+  background:var(--dusty-tint);color:var(--dusty-ink);
+}
+.ch-card.is-sms .ci{background:var(--tint-rose);color:var(--rose-ink)}
+.ch-card.is-mail .ci{background:var(--sage-soft);color:var(--forest)}
+.ch-card.is-kakao .ci{background:#FEE500;color:#3C1E1E}
+.ch-card .ch-k{
+  font-size:.7rem;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-3);
+}
+.ch-card .ch-v{
+  font-family:var(--font-display);font-size:.92rem;line-height:1.45;
+  color:var(--forest);word-break:keep-all;
+}
+.ch-card .ch-s{font-size:.78rem;line-height:1.5;color:var(--ink-3);word-break:keep-all}
+@media (min-width:900px){.ch-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+.note-fine{
+  margin-top:16px;font-size:.79rem;line-height:1.7;color:var(--ink-3);word-break:keep-all;
+}
+.note-fine a{color:var(--forest);border-bottom:1px solid var(--gold-soft)}
+
+/* ===== 기관·학교 문의 체크리스트 ===== */
+.check-card{
+  background:var(--card);border:1px solid var(--line-2);
+  border-left:3px solid var(--lavender);
+  border-radius:16px;
+  padding:clamp(20px,4vw,30px);min-width:0;
+  box-shadow:var(--shadow-sm);
+}
+.check-card .c-kicker{
+  font-size:.72rem;letter-spacing:.16em;font-weight:600;color:var(--gold-ink);
+  text-transform:uppercase;
+}
+.check-card h3{
+  margin-top:8px;font-family:var(--font-display);font-weight:600;
+  font-size:clamp(1.06rem,3.6vw,1.26rem);line-height:1.5;
+  letter-spacing:-.02em;color:var(--ink);word-break:keep-all;
+}
+.check-card .c-lead{
+  margin-top:10px;font-size:.9rem;line-height:1.85;color:var(--ink-2);word-break:keep-all;
+}
+.check-card .c-lead b{color:var(--ink);font-weight:600}
+.check-list{margin-top:18px;counter-reset:ck;display:grid;gap:12px}
+.check-list li{
+  position:relative;padding-left:34px;counter-increment:ck;
+  font-size:.89rem;line-height:1.78;color:var(--ink-2);word-break:keep-all;
+}
+.check-list li::before{
+  content:counter(ck,decimal-leading-zero);
+  position:absolute;left:0;top:1px;
+  display:inline-flex;align-items:center;justify-content:center;
+  width:23px;height:23px;border-radius:50%;
+  background:var(--gold-tint);color:var(--gold-ink);
+  font-size:.68rem;font-weight:600;font-variant-numeric:tabular-nums;
+}
+.check-list li b{display:block;color:var(--ink);font-weight:600}
+.check-list li span{color:var(--ink-3);font-size:.85rem}
+@media (min-width:820px){.check-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 26px}}
+
+/* ===== 안내서 PDF 내려받기 ===== */
+.dl-box{
+  display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;
+  margin-top:22px;padding:18px 20px;
+  background:var(--gold-tint);border:1px solid rgba(179,156,125,.42);
+  border-radius:16px;min-width:0;
+}
+.dl-box .dl-ico{
+  flex:none;display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;border-radius:12px;
+  background:rgba(255,252,247,.92);color:var(--gold-ink);
+  box-shadow:var(--shadow-sm);
+}
+.dl-box .dl-txt{min-width:0;flex:1 1 15em}
+.dl-box .dl-k{
+  display:block;font-size:.72rem;letter-spacing:.14em;font-weight:600;
+  color:var(--gold-ink);text-transform:uppercase;
+}
+.dl-box .dl-t{
+  display:block;margin-top:3px;font-family:var(--font-display);
+  font-size:.98rem;line-height:1.55;color:var(--ink);word-break:keep-all;
+}
+.dl-box .dl-s{display:block;margin-top:3px;font-size:.8rem;color:var(--ink-3)}
+.btn-dl{
+  display:inline-flex;align-items:center;gap:8px;flex:none;
+  padding:12px 20px;border-radius:999px;
+  background:var(--forest);color:#fff;font-size:.88rem;font-weight:600;
+  box-shadow:var(--shadow-sm);
+  transition:transform .2s ease,background .2s ease;
+}
+.btn-dl:hover{transform:translateY(-2px);background:var(--forest-deep);color:#fff}
+.btn-dl svg{flex:none}
+
+/* ===== 칼럼 ===== */
+.col-list{display:grid;gap:14px;margin-top:26px;min-width:0}
+.col-card{
+  background:var(--card);border:1px solid var(--line-2);
+  border-radius:var(--radius);box-shadow:var(--shadow-sm);
+  overflow:hidden;min-width:0;
+}
+.col-card[open]{border-color:rgba(158,143,178,.42)}
+.col-card summary{
+  display:grid;gap:7px;padding:20px 22px;cursor:pointer;list-style:none;
+  position:relative;padding-right:52px;
+}
+.col-card summary::-webkit-details-marker{display:none}
+.col-card summary:hover{background:rgba(241,235,246,.32)}
+.col-tag{
+  display:inline-flex;align-items:center;width:fit-content;
+  padding:4px 11px;border-radius:999px;
+  background:var(--lavender-tint);color:var(--lavender-ink);
+  font-size:.72rem;font-weight:600;letter-spacing:.02em;
+}
+.col-title{
+  font-family:var(--font-display);font-weight:600;
+  font-size:clamp(1rem,3.4vw,1.14rem);line-height:1.6;
+  letter-spacing:-.02em;color:var(--ink);word-break:keep-all;
+}
+.col-sum{
+  font-size:.88rem;line-height:1.8;color:var(--ink-3);word-break:keep-all;
+}
+.col-card .chev{
+  position:absolute;right:20px;top:24px;color:var(--ink-3);
+  transition:transform .25s ease;
+}
+.col-card[open] .chev{transform:rotate(180deg)}
+.col-more{
+  display:inline-flex;align-items:center;gap:5px;margin-top:2px;
+  font-size:.8rem;font-weight:600;color:var(--forest);
+}
+.col-body{padding:0 22px 22px;border-top:1px solid var(--line-2);margin-top:2px}
+.col-body > p{
+  margin-top:14px;font-size:.92rem;line-height:1.95;color:var(--ink-2);word-break:keep-all;
+}
+.col-body > p:first-child{margin-top:16px}
+.col-author{
+  margin-top:16px;font-size:.8rem;color:var(--ink-3);
+}
+.col-cta{
+  margin-top:18px;padding:15px 17px;
+  background:var(--paper-2);border-radius:12px;
+  font-size:.87rem;line-height:1.8;color:var(--ink-2);word-break:keep-all;
+}
+.col-cta b{display:block;font-family:var(--font-display);font-size:.92rem;color:var(--forest);margin-bottom:4px}
+.col-cta .go{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:8px}
+.col-cta a{color:var(--forest);font-weight:600;border-bottom:1px solid var(--gold-soft)}
+.col-cta a:hover{color:var(--lavender-ink)}
+
 </style>
 </head>
 <body>
@@ -2088,14 +2345,37 @@ body::before{
           전화 문의 <span class="num">010-5965-3175</span>
         </a>
         <a class="btn btn-ghost" href="#institutions">기관·학교 의뢰</a>
+        <a class="btn btn-ghost" href="#brochure">안내서 PDF</a>
       </div>
 
       <div class="page-chips" aria-label="이 페이지의 목차">
         <a href="#supervision">상담자 슈퍼비전</a>
         <a href="#enneagram">에니어그램 교육</a>
         <a href="#institutions">기관·학교 의뢰</a>
+        <a href="#brochure">안내서 PDF</a>
         <a href="#contact">교육 문의</a>
       </div>
+    </div>
+  </section>
+
+  <section class="sec-tight" id="brochure" aria-labelledby="brochureTitle" style="padding:0 0 8px">
+    <div class="wrap">
+      <h2 id="brochureTitle" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">소장 프로필 및 강의·슈퍼비전 안내서 다운로드</h2>
+      <div class="dl-box reveal" style="margin-top:22px">
+        <span class="dl-ico" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3.5H7A1.5 1.5 0 0 0 5.5 5v14A1.5 1.5 0 0 0 7 20.5h10a1.5 1.5 0 0 0 1.5-1.5V8Z"/><path d="M14 3.5V8h4.5"/><path d="M12 11.5v5"/><path d="m9.8 14.3 2.2 2.2 2.2-2.2"/></svg>
+        </span>
+        <span class="dl-txt">
+          <span class="dl-k">Brochure · PDF</span>
+          <span class="dl-t">소장 프로필 및 강의·슈퍼비전 안내서 (A4 2쪽)</span>
+          <span class="dl-s">내부 결재·일정 협의에 바로 쓰실 수 있도록 정리한 인쇄용 안내서입니다.</span>
+        </span>
+        <a class="btn-dl" href="assets/dr-park-feel-counseling-brochure.pdf" download="박진윤필가족상담연구소-소장프로필-강의슈퍼비전-안내서.pdf" type="application/pdf">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5v11"/><path d="m7.5 10 4.5 4.5L16.5 10"/><path d="M4.5 20.5h15"/></svg>
+          안내서 PDF 내려받기
+        </a>
+      </div>
+
     </div>
   </section>
 
@@ -2249,6 +2529,23 @@ body::before{
           <p>정해진 일정에 교육·특강을 진행합니다.</p>
         </li>
       </ol>
+
+      <div class="check-card reveal" style="margin-top:34px">
+        <p class="c-kicker">Before you ask</p>
+        <h3>기관·학교 교육 및 특강 문의 시 참고 사항</h3>
+        <p class="c-lead">
+          아래 내용을 함께 적어 전화(<a href="tel:010-5965-3175" style="color:var(--forest);font-weight:600;border-bottom:1px solid var(--gold-soft)">010-5965-3175</a>) 또는
+          이메일(<a href="mailto:jinyoun.park.phd@gmail.com?subject=%EA%B8%B0%EA%B4%80%20%EA%B5%90%EC%9C%A1%C2%B7%ED%8A%B9%EA%B0%95%20%EB%AC%B8%EC%9D%98" style="color:var(--forest);font-weight:600;border-bottom:1px solid var(--gold-soft)">jinyoun.park.phd@gmail.com</a>)로
+          문의해 주시면 일정과 교육 설계를 더욱 빠르고 정확하게 안내해 드립니다.
+        </p>
+
+        <ol class="check-list">
+          <li><b>기관(학교)명 및 담당자 연락처</b><span>부서·직함, 연락 가능한 전화번호나 이메일</span></li>
+          <li><b>교육 대상 및 예상 인원</b><span>예: 대학 교수·교직원, 초·중·고 교사, 상담 실무자, 학부모 등</span></li>
+          <li><b>희망 일정 및 진행 형태</b><span>1회 특강 90분~2시간 / 연속 워크숍 / 대면 또는 Zoom</span></li>
+          <li><b>희망 교육 주제</b><span>에니어그램 학생상담 역량강화, 부모교육 및 가족소통, 직장인 관계 워크숍, 심리검사 실시 등</span></li>
+        </ol>
+      </div>
 
       <p class="price-pill reveal" style="margin-top:22px"><span>기관 교육·특강</span><span>시간 협의</span><span>별도 문의</span></p>
     </div>
