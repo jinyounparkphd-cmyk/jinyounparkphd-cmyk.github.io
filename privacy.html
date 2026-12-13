@@ -4,11 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>개인정보처리방침 | 박진윤필가족상담연구소</title>
-<meta name="description" content="박진윤필가족상담연구소의 개인정보처리방침 — 수집 항목, 이용 목적, 보유 기간, 제3자 제공, 정보주체의 권리 안내.">
+<meta name="description" content="박진윤필가족상담연구소의 개인정보처리방침 — 처리 목적과 항목, 민감정보, 보유 기간, 제3자 제공·위탁, 정보주체의 권리와 구제 방법 안내.">
+<meta name="author" content="박진윤">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://feelcounseling.kr/privacy.html">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#FBF6ED">
+<link rel="icon" type="image/png" href="assets/emblem.png">
+<link rel="apple-touch-icon" href="assets/emblem.png">
 <style>
 :root{
   --lavender:#9E8FB2;
@@ -127,6 +130,8 @@ section.clause + section.clause{
   font-size:1.06rem;font-weight:600;letter-spacing:-.02em;
   color:var(--forest);
   display:flex;gap:9px;align-items:baseline;
+  flex-wrap:wrap;
+  word-break:keep-all;
 }
 .clause h2 .no{
   font-family:var(--font-body);
@@ -143,6 +148,18 @@ section.clause + section.clause{
 .clause li::before{
   content:"";position:absolute;left:0;top:.72em;
   width:4px;height:4px;border-radius:50%;background:var(--rose-deep);
+}
+.clause ol{margin-top:10px;display:grid;gap:7px;counter-reset:cl-item}
+.clause ol > li{
+  position:relative;padding-left:1.5em;
+  counter-increment:cl-item;
+  font-size:.92rem;color:var(--ink-2);line-height:1.78;word-break:keep-all;
+}
+.clause ol > li::before{
+  content:counter(cl-item) ".";
+  position:absolute;left:0;top:0;
+  color:var(--gold-deep);font-weight:600;
+  font-variant-numeric:tabular-nums;
 }
 .clause strong{color:var(--ink);font-weight:600}
 .box{
@@ -187,6 +204,19 @@ section.clause + section.clause{
 }
 .footer-legal a{font-size:.8rem;color:rgba(250,246,238,.74);text-decoration:underline;text-decoration-color:rgba(250,246,238,.28);text-underline-offset:3px}
 .footer-legal a:hover{color:#FAF6EE}
+.footer-legal strong a{color:#FAF6EE;font-weight:700;text-decoration-color:rgba(250,246,238,.5)}
+.footer-crisis{
+  margin-top:22px;
+  padding:13px 16px;
+  border-radius:14px;
+  background:rgba(250,246,238,.06);
+  border:1px solid rgba(250,246,238,.16);
+  border-left:3px solid var(--rose-deep);
+  font-size:.79rem;
+  line-height:1.75;
+  color:rgba(250,246,238,.82);
+  word-break:keep-all;
+}
 .footer-copy{
   padding-top:20px;font-size:.74rem;color:rgba(250,246,238,.42);
   display:flex;flex-wrap:wrap;gap:6px 14px;letter-spacing:.02em;
@@ -292,91 +322,128 @@ section.clause + section.clause{
         <span>시행일 2026년 12월 13일</span>
       </p>
       <p class="doc-lead">
-        박진윤필가족상담연구소는 상담을 문의하고 찾아오시는 분들의 개인정보를 소중히 여기며,
-        「개인정보 보호법」 등 관련 법령을 따릅니다. 이 방침은 어떤 정보를 어떤 목적으로 받고,
-        얼마 동안 보관하며, 어떻게 지키는지를 안내합니다.
+        박진윤필가족상담연구소(이하 "연구소")는 「개인정보 보호법」에 따라 상담을 문의하거나
+        받는 분의 개인정보를 보호하고, 관련 고충을 원활하게 처리하기 위해 다음과 같이
+        개인정보처리방침을 둡니다.
       </p>
+      <nav class="toc" aria-label="목차">
+        <a href="#purpose">처리 목적</a>
+        <a href="#items">처리 항목</a>
+        <a href="#sensitive">민감정보</a>
+        <a href="#child">만 14세 미만</a>
+        <a href="#retention">보유 기간</a>
+        <a href="#third-party">제3자 제공</a>
+        <a href="#entrust">위탁</a>
+        <a href="#destroy">파기</a>
+        <a href="#rights">정보주체의 권리</a>
+        <a href="#safety">안전성 확보</a>
+        <a href="#cookie">쿠키</a>
+        <a href="#officer">보호책임자</a>
+        <a href="#remedy">권익 침해 구제</a>
+        <a href="#change">방침의 변경</a>
+      </nav>
     </div>
 
     <div class="doc-card">
 
+      <section class="clause" id="purpose">
+        <h2><span class="no">제1조</span>처리 목적</h2>
+        <p>연구소는 다음 목적으로만 개인정보를 처리하며, 목적이 바뀌면 미리 동의를 받습니다.</p>
+        <ol>
+          <li>상담 문의에 대한 답변과 상담 일정 안내</li>
+          <li>개인·부부·가족·청소년 상담과 심리검사의 진행 및 기록 관리</li>
+          <li>교육·특강·슈퍼비전 의뢰에 대한 연락과 진행</li>
+          <li>상담비 결제와 영수증 발급</li>
+        </ol>
+      </section>
+
       <section class="clause" id="items">
-        <h2><span class="no">01</span>수집하는 개인정보 항목</h2>
-        <p>상담 문의와 예약, 상담 진행을 위해 아래의 정보를 받습니다.</p>
-        <ul>
-          <li>성명</li>
-          <li>연락처(전화번호, 이메일 주소)</li>
-          <li>상담 문의 및 예약 과정에서 이용자가 자발적으로 제공한 내용</li>
-        </ul>
+        <h2><span class="no">제2조</span>처리하는 개인정보 항목</h2>
+        <ol>
+          <li><strong>문의할 때</strong>: 이름, 연락처(전화번호, 카카오톡, 이메일 중 남겨 주신 것), 희망 일정, 문의 내용</li>
+          <li><strong>상담을 진행할 때</strong>: 생년월일, 성별, 보호자 연락처(미성년자), 상담 신청서 내용</li>
+          <li><strong>상담과 검사 과정에서 생기는 정보</strong>: 상담 기록, 심리검사 결과</li>
+          <li><strong>결제할 때</strong>: 결제 수단(카드·현금·계좌이체)에 따른 결제 확인 및 영수증 발급 정보</li>
+        </ol>
         <div class="box">
-          <p>홈페이지 자체에는 회원가입, 문의 양식, 방문자 분석 도구를 두고 있지 않습니다. 문의는 전화·카카오톡·이메일로 받으며, 상담에 필요한 정보만 요청합니다.</p>
+          <p>홈페이지 자체에는 회원가입과 문의 양식, 방문자 분석 도구를 두고 있지 않습니다. 문의는 전화·카카오톡·이메일로 받으며, 상담에 필요한 정보만 요청합니다.</p>
         </div>
       </section>
 
-      <section class="clause" id="purpose">
-        <h2><span class="no">02</span>개인정보의 수집·이용 목적</h2>
-        <ul>
-          <li>상담 예약 및 일정 안내</li>
-          <li>상담 진행과 사후 연락</li>
-          <li>상담 관련 문의에 대한 응대</li>
-        </ul>
-        <p>위 목적과 다른 용도로는 이용하지 않으며, 다른 용도가 필요할 때에는 미리 동의를 받습니다.</p>
+      <section class="clause" id="sensitive">
+        <h2><span class="no">제3조</span>민감정보의 처리</h2>
+        <p>상담 기록과 심리검사 결과에는 건강 등에 관한 민감정보가 포함될 수 있습니다. 연구소는 첫 상담에서 이 정보의 처리에 대해 다른 개인정보와 구분하여 별도로 동의를 받습니다.</p>
+      </section>
+
+      <section class="clause" id="child">
+        <h2><span class="no">제4조</span>만 14세 미만 아동의 개인정보</h2>
+        <p>만 14세 미만 아동의 개인정보는 법정대리인(보호자)의 동의를 받아 처리합니다.</p>
       </section>
 
       <section class="clause" id="retention">
-        <h2><span class="no">03</span>개인정보의 보유 및 이용 기간</h2>
-        <p>상담 종료 후 <strong>5년간</strong> 보관한 뒤 파기합니다. 관련 법령에 따라 별도의 보존 의무가 있는 경우에는 그 기간 동안 보관합니다.</p>
-        <p>보관 기간이 지나거나 처리 목적을 달성한 개인정보는 지체 없이 파기합니다.</p>
+        <h2><span class="no">제5조</span>처리 및 보유 기간</h2>
+        <ol>
+          <li><strong>문의만 하고 상담을 진행하지 않은 경우</strong>: 문의일로부터 6개월</li>
+          <li><strong>상담 기록과 심리검사 결과</strong>: 상담 종결일로부터 3년</li>
+          <li><strong>결제·세금 관련 기록</strong>: 관계 법령이 정한 기간</li>
+        </ol>
+        <p>보유 기간이 끝나거나 처리 목적을 달성한 개인정보는 지체 없이 파기합니다.</p>
       </section>
 
       <section class="clause" id="third-party">
-        <h2><span class="no">04</span>개인정보의 제3자 제공</h2>
-        <p>원칙적으로 이용자의 개인정보를 제3자에게 제공하지 않습니다. 다만 아래의 경우에는 예외로 합니다.</p>
-        <ul>
-          <li>이용자가 사전에 동의한 경우</li>
-          <li>법령에 따라 제공을 요구받은 경우</li>
-          <li>내담자 본인이나 다른 사람의 생명·안전에 급박한 위험이 있어 필요한 경우</li>
-        </ul>
-      </section>
-
-      <section class="clause" id="destroy">
-        <h2><span class="no">05</span>개인정보의 파기 절차와 방법</h2>
-        <ul>
-          <li>종이에 기록된 정보는 분쇄하거나 소각합니다.</li>
-          <li>전자적 파일 형태의 정보는 복구할 수 없는 방법으로 삭제합니다.</li>
-        </ul>
-      </section>
-
-      <section class="clause" id="rights">
-        <h2><span class="no">06</span>정보주체의 권리</h2>
-        <p>이용자는 언제든지 자신의 개인정보에 대해 아래의 권리를 행사할 수 있습니다.</p>
-        <ul>
-          <li>개인정보 열람 요청</li>
-          <li>오류가 있는 경우 정정 요청</li>
-          <li>삭제 요청</li>
-          <li>처리정지 요청</li>
-        </ul>
-        <p>권리 행사는 전화나 이메일로 요청하실 수 있으며, 본인 확인 후 지체 없이 처리하겠습니다.</p>
+        <h2><span class="no">제6조</span>제3자 제공</h2>
+        <p>연구소는 개인정보를 제3자에게 제공하지 않습니다. 다만 본인이 동의한 경우, 법률에 특별한 규정이 있는 경우, 생명이나 신체의 안전에 급박한 위험이 있는 경우에는 예외로 합니다.</p>
       </section>
 
       <section class="clause" id="entrust">
-        <h2><span class="no">07</span>개인정보 처리의 위탁</h2>
-        <p>현재 상담과 관련한 개인정보 처리 업무를 외부에 위탁하고 있지 않습니다.</p>
+        <h2><span class="no">제7조</span>처리 위탁</h2>
+        <p>연구소는 개인정보 처리를 외부에 위탁하지 않습니다.</p>
         <p>홈페이지는 정적 호스팅 서비스(GitHub Pages)로 운영되며, 이메일은 Gmail을 통해 주고받습니다. 이들 서비스의 운영 과정에는 해당 서비스 제공자의 정책이 적용됩니다.</p>
       </section>
 
+      <section class="clause" id="destroy">
+        <h2><span class="no">제8조</span>파기 절차와 방법</h2>
+        <p>보유 기간이 끝나거나 목적을 이룬 개인정보는 지체 없이 파기합니다. 종이 기록은 분쇄하거나 소각하고, 전자 파일은 복구할 수 없는 방법으로 삭제합니다.</p>
+      </section>
+
+      <section class="clause" id="rights">
+        <h2><span class="no">제9조</span>정보주체의 권리와 행사 방법</h2>
+        <p>내담자(미성년자의 경우 법정대리인)는 언제든지 개인정보의 열람, 정정, 삭제, 처리정지를 요구할 수 있습니다. 전화나 이메일로 요청하시면 지체 없이 조치합니다. 다만 법령에 따라 보관해야 하는 정보는 삭제가 제한될 수 있습니다.</p>
+      </section>
+
+      <section class="clause" id="safety">
+        <h2><span class="no">제10조</span>안전성 확보 조치</h2>
+        <p>연구소는 상담 기록을 잠금장치가 있는 보관함에 두고, 전자 기록은 비밀번호로 접근을 제한하며, 소장 외의 사람이 열람하지 못하도록 관리합니다.</p>
+      </section>
+
+      <section class="clause" id="cookie">
+        <h2><span class="no">제11조</span>쿠키 등 자동 수집 장치</h2>
+        <p>연구소 홈페이지는 회원가입이 없으며, 방문 분석 도구나 쿠키를 사용하지 않습니다.</p>
+      </section>
+
       <section class="clause" id="officer">
-        <h2><span class="no">08</span>개인정보 보호책임자</h2>
+        <h2><span class="no">제12조</span>개인정보 보호책임자</h2>
         <p>개인정보 처리에 관한 문의, 열람·정정·삭제 요청은 아래로 연락해 주세요.</p>
         <div class="contact-box">
-          <p><b>개인정보 보호책임자</b> 박진윤 (박진윤필가족상담연구소 대표)</p>
-          <p>전화 <a href="tel:010-5965-3175">010-5965-3175</a> · 이메일 <a href="mailto:jinyoun.park.phd@gmail.com">jinyoun.park.phd@gmail.com</a></p>
+          <p><b>성명</b> 박진윤 (소장)</p>
+          <p><b>전화</b> <a href="tel:010-5965-3175">010-5965-3175</a> · <b>이메일</b> <a href="mailto:jinyoun.park.phd@gmail.com">jinyoun.park.phd@gmail.com</a></p>
         </div>
       </section>
 
+      <section class="clause" id="remedy">
+        <h2><span class="no">제13조</span>권익 침해 구제 방법</h2>
+        <p>개인정보 침해에 대한 신고나 상담이 필요하시면 아래 기관에 문의하실 수 있습니다.</p>
+        <ul>
+          <li>개인정보분쟁조정위원회: (국번 없이) 1833-6972, <a href="https://www.kopico.go.kr" target="_blank" rel="noopener noreferrer" style="color:var(--forest);font-weight:600;border-bottom:1px solid var(--gold-soft)">www.kopico.go.kr</a></li>
+          <li>개인정보침해신고센터: (국번 없이) 118, <a href="https://privacy.kisa.or.kr" target="_blank" rel="noopener noreferrer" style="color:var(--forest);font-weight:600;border-bottom:1px solid var(--gold-soft)">privacy.kisa.or.kr</a></li>
+          <li>경찰청 사이버범죄신고시스템: (국번 없이) 182, <a href="https://ecrm.police.go.kr" target="_blank" rel="noopener noreferrer" style="color:var(--forest);font-weight:600;border-bottom:1px solid var(--gold-soft)">ecrm.police.go.kr</a></li>
+        </ul>
+      </section>
+
       <section class="clause" id="change">
-        <h2><span class="no">09</span>방침의 변경</h2>
-        <p>이 방침의 내용이 바뀌는 경우에는 시행 전에 홈페이지를 통해 안내드립니다.</p>
+        <h2><span class="no">제14조</span>처리방침의 변경</h2>
+        <p>이 개인정보처리방침은 2026년 12월 13일부터 시행합니다.</p>
+        <p>방침의 내용이 바뀌는 경우에는 시행 전에 홈페이지를 통해 안내드립니다.</p>
         <p>공고일 2026년 12월 13일 · 시행일 2026년 12월 13일</p>
       </section>
 
@@ -405,14 +472,18 @@ section.clause + section.clause{
     </div>
 
     <nav class="footer-legal" aria-label="약관 및 정책">
-      <a href="privacy.html">개인정보처리방침</a>
+      <strong><a href="privacy.html">개인정보처리방침</a></strong>
       <a href="policy.html">상담 이용 규정</a>
       <a href="policy.html#ethics">상담 윤리 및 비밀보장</a>
     </nav>
 
+    <p class="footer-crisis">
+      위급한 상황이라면 109(자살예방상담, 24시간), 1577-0199(정신건강위기상담), 112·119로 바로 연락해 주세요.
+    </p>
+
     <div class="footer-copy">
       <span>© 2026 박진윤필가족상담연구소</span>
-      <span>상담 내용은 상담 윤리강령에 따라 비밀이 보장되며, 법령상 예외가 있는 경우 상담 전에 안내드립니다.</span>
+      <span>상담 내용은 비밀이 보장됩니다. 다만 생명과 안전이 위협받는 경우처럼 법과 윤리규정이 정한 예외가 있으며, 첫 상담에서 자세히 안내드립니다.</span>
     </div>
   </div>
 </footer>

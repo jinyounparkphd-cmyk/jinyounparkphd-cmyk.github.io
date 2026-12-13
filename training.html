@@ -11,6 +11,8 @@
 <link rel="canonical" href="https://feelcounseling.kr/training.html">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#FBF6ED">
+<link rel="icon" type="image/png" href="assets/emblem.png">
+<link rel="apple-touch-icon" href="assets/emblem.png">
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
@@ -817,6 +819,23 @@ section[id],main{scroll-margin-top:calc(var(--header-h) + env(safe-area-inset-to
   font-variant-numeric:tabular-nums;
   letter-spacing:.02em;
 }
+.cert-figure{margin-top:20px}
+.cert-figure a{
+  display:block;border-radius:var(--radius-sm);overflow:hidden;
+  border:1px solid var(--line);background:var(--card);
+  box-shadow:var(--shadow-sm);
+}
+.cert-figure img{width:100%;height:auto;display:block;transition:transform .35s ease}
+.cert-figure a:hover img{transform:scale(1.015)}
+.cert-figure figcaption{
+  margin-top:10px;font-size:.79rem;line-height:1.7;
+  color:var(--ink-3);word-break:keep-all;
+}
+.cert-figure figcaption a{
+  color:var(--forest);font-weight:600;
+  border-bottom:1px solid var(--gold-soft);
+}
+.cert-figure figcaption a:hover{border-bottom-color:var(--rose-deep)}
 .book{
   display:flex;gap:16px;align-items:flex-start;
   padding:16px;
@@ -1020,6 +1039,56 @@ section[id],main{scroll-margin-top:calc(var(--header-h) + env(safe-area-inset-to
   border-bottom:1px solid var(--gold-soft);
   padding-bottom:1px;
 }
+.faq .answer ul{margin-top:10px;margin-bottom:2px;display:grid;gap:5px}
+.faq .answer ul + p{margin-top:11px}
+.faq .answer ul > li{
+  position:relative;padding-left:15px;
+  font-size:.9rem;line-height:1.78;
+  word-break:keep-all;
+}
+.faq .answer ul > li::before{
+  content:"";position:absolute;left:0;top:.74em;
+  width:5px;height:5px;border-radius:50%;background:var(--rose-deep);
+}
+.faq .answer .ans-sub{margin-top:11px}
+
+/* ============ 위기 안내 ============ */
+.crisis{
+  margin-top:clamp(22px,3.6vw,30px);
+  padding:clamp(20px,3.8vw,30px);
+  border-radius:var(--radius);
+  background:linear-gradient(168deg,#FFF9F1 0%,var(--rose-tint) 62%,var(--gold-tint) 100%);
+  border:1px solid rgba(196,154,165,.46);
+  box-shadow:var(--shadow-sm);
+  min-width:0;
+}
+.crisis-title{
+  display:flex;align-items:center;gap:9px;
+  font-family:var(--font-display);font-weight:600;
+  font-size:clamp(1.04rem,3.2vw,1.2rem);letter-spacing:-.02em;line-height:1.45;
+  color:var(--forest);word-break:keep-all;
+}
+.crisis-title svg{flex:none;color:var(--rose-ink)}
+.crisis-lead{
+  margin-top:10px;font-size:.92rem;line-height:1.85;
+  color:var(--ink-2);word-break:keep-all;
+}
+.crisis-list{margin-top:16px;display:grid;gap:10px}
+.crisis-list > li{
+  position:relative;padding-left:16px;
+  font-size:.9rem;line-height:1.8;color:var(--ink-2);word-break:keep-all;
+}
+.crisis-list > li::before{
+  content:"";position:absolute;left:0;top:.8em;
+  width:5px;height:5px;border-radius:50%;background:var(--rose-deep);
+}
+.crisis-list strong{color:var(--forest);font-weight:600}
+.crisis-list a{
+  color:var(--forest);font-weight:600;font-variant-numeric:tabular-nums;
+  border-bottom:1px solid var(--gold-soft);padding-bottom:1px;
+}
+.crisis-list a:hover{border-bottom-color:var(--rose-deep)}
+.crisis-in-footer{margin:26px 0 0}
 
 /* ============ 상담 시간과 비용 ============ */
 .fees{
@@ -1368,6 +1437,19 @@ section[id],main{scroll-margin-top:calc(var(--header-h) + env(safe-area-inset-to
   text-underline-offset:3px;
 }
 .footer-legal a:hover{color:#FAF6EE}
+.footer-legal strong a{color:#FAF6EE;font-weight:700;text-decoration-color:rgba(250,246,238,.5)}
+.footer-crisis{
+  margin-top:22px;
+  padding:13px 16px;
+  border-radius:14px;
+  background:rgba(250,246,238,.06);
+  border:1px solid rgba(250,246,238,.16);
+  border-left:3px solid var(--rose-deep);
+  font-size:.79rem;
+  line-height:1.75;
+  color:rgba(250,246,238,.82);
+  word-break:keep-all;
+}
 .footer-copy{
   padding-top:22px;
   font-size:.74rem;
@@ -1594,6 +1676,7 @@ body::before{
 .contact-line .ico{background:var(--dusty-tint);color:var(--dusty-ink)}
 .contact-card .contact-line:nth-of-type(2) .ico{background:var(--lavender-tint);color:var(--lavender-ink)}
 .contact-card .contact-line.is-static .ico{background:var(--rose-tint);color:var(--rose-ink)}
+.contact-card .contact-line.is-email .ico{background:var(--rose-tint);color:var(--rose-ink)}
 .map-links a:hover{background:var(--dusty-tint)}
 .perks li::before{background:var(--rose-deep)}
 .hours a{border-bottom-color:var(--gold-soft)}
@@ -1944,7 +2027,7 @@ body::before{
       <h1 id="pageTitle">전문가교육</h1>
       <p class="page-lead">
         <strong>상담자를 기르고, 기관과 학교의 관계 문화를 함께 설계합니다.</strong><br>
-        상담심리전문가·수련감독 경험을 바탕으로 예비·현장 상담자의 사례를 함께 읽고,
+        상담심리사 1급·수련감독 경험을 바탕으로 예비·현장 상담자의 사례를 함께 읽고,
         기관과 학교를 위한 에니어그램·의사소통·가족 이해 교육을 진행합니다.
       </p>
 
@@ -1976,7 +2059,7 @@ body::before{
         <div class="detail">
           <h3>상담자를 위한 슈퍼비전과 기관 교육·특강</h3>
           <p class="lead">
-            상담심리전문가·수련감독 경험을 바탕으로 예비·현장 상담자의 사례를 함께 읽고,
+            상담심리사 1급·수련감독 경험을 바탕으로 예비·현장 상담자의 사례를 함께 읽고,
             기관과 학교를 위한 에니어그램·의사소통·가족 이해 교육을 진행합니다.
           </p>
           <ul class="panel-list">
@@ -1986,10 +2069,10 @@ body::before{
             <li>부모교육 프로그램 및 예비 상담자 교육</li>
           </ul>
           <p class="panel-note">
-            상담심리전문가(한국상담심리학회 1급 No. 139)·가족상담전문가 수련감독·1급 부부상담전문가 수퍼바이저 자격과
+            상담심리사 1급(<a href="https://krcpa.or.kr" target="_blank" rel="noopener noreferrer" style="color:var(--forest);font-weight:600;border-bottom:1px solid var(--gold-soft)">한국상담심리학회</a> No. 139)·가족상담전문가 수련감독·1급 부부상담전문가 수퍼바이저 자격과
             대학·대학원 외래교수 경험을 바탕으로 진행합니다.
           </p>
-          <p class="price-pill"><span>개인·집단 슈퍼비전</span><span>50분</span><span>80,000원</span></p>
+          <p class="price-pill"><span>개인 슈퍼비전 50분 80,000원</span><span>집단 슈퍼비전 1인 50분 80,000원</span></p>
         </div>
       </div>
     </div>
@@ -2142,7 +2225,7 @@ body::before{
             </span>
           </a>
 
-          <a class="contact-line is-kakao" href="http://pf.kakao.com/_mNFxmX/chat" target="_blank" rel="noopener noreferrer" aria-label="카카오톡 채널로 문의하기 (새 창)">
+          <a class="contact-line is-kakao" href="https://pf.kakao.com/_mNFxmX/chat" target="_blank" rel="noopener noreferrer" aria-label="카카오톡 채널로 문의하기 (새 창)">
             <span class="ico" aria-hidden="true">
               <svg class="kk-ico" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.2C6.7 3.2 2.4 6.5 2.4 10.6c0 2.6 1.6 4.9 4.1 6.3l-1 3.6c-.1.3.2.5.5.4l4.2-2.8c.6.1 1.2.1 1.8.1 5.3 0 9.6-3.3 9.6-7.6S17.3 3.2 12 3.2Z"/></svg>
             </span>
@@ -2152,7 +2235,7 @@ body::before{
             </span>
           </a>
 
-          <div class="contact-line is-static">
+          <a class="contact-line is-email" href="mailto:jinyoun.park.phd@gmail.com">
             <span class="ico" aria-hidden="true">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg>
             </span>
@@ -2160,7 +2243,7 @@ body::before{
               <span class="lab">Email</span>
               <span class="val small selectable">jinyoun.park.phd@gmail.com</span>
             </span>
-          </div>
+          </a>
 
           <a class="contact-line" href="index.html#way">
             <span class="ico" aria-hidden="true">
@@ -2216,19 +2299,23 @@ body::before{
       <span>사업자등록번호 856-98-01850</span>
       <span>경기 남양주시 다산순환로 20, 다산현대프리미어캠퍼스몰 C동 4층 C-A-04-015호</span>
       <span>전화 <a href="tel:010-5965-3175">010-5965-3175</a></span>
-      <span>카카오톡 채널 <a href="http://pf.kakao.com/_mNFxmX/chat" target="_blank" rel="noopener noreferrer">@feelcounseling</a></span>
-      <span>이메일 jinyoun.park.phd@gmail.com</span>
+      <span>카카오톡 채널 <a href="https://pf.kakao.com/_mNFxmX/chat" target="_blank" rel="noopener noreferrer">@feelcounseling</a></span>
+      <span>이메일 <a href="mailto:jinyoun.park.phd@gmail.com">jinyoun.park.phd@gmail.com</a></span>
     </div>
 
     <nav class="footer-legal" aria-label="약관 및 정책">
-      <a href="privacy.html">개인정보처리방침</a>
+      <strong><a href="privacy.html">개인정보처리방침</a></strong>
       <a href="policy.html">상담 이용 규정</a>
       <a href="policy.html#ethics">상담 윤리 및 비밀보장</a>
     </nav>
 
+    <p class="footer-crisis">
+      위급한 상황이라면 109(자살예방상담, 24시간), 1577-0199(정신건강위기상담), 112·119로 바로 연락해 주세요.
+    </p>
+
     <div class="footer-copy">
       <span>© 2026 박진윤필가족상담연구소</span>
-      <span>상담 내용은 상담 윤리강령에 따라 비밀이 보장되며, 법령상 예외가 있는 경우 상담 전에 안내드립니다.</span>
+      <span>상담 내용은 비밀이 보장됩니다. 다만 생명과 안전이 위협받는 경우처럼 법과 윤리규정이 정한 예외가 있으며, 첫 상담에서 자세히 안내드립니다.</span>
     </div>
   </div>
 </footer>
@@ -2238,7 +2325,7 @@ body::before{
     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5Z"/></svg>
     <span class="bar-label">전화 문의<small>010-5965-3175</small></span>
   </a>
-  <a class="is-kakao" href="http://pf.kakao.com/_mNFxmX/chat" target="_blank" rel="noopener noreferrer" aria-label="카카오톡 채널로 문의하기 (새 창)">
+  <a class="is-kakao" href="https://pf.kakao.com/_mNFxmX/chat" target="_blank" rel="noopener noreferrer" aria-label="카카오톡 채널로 문의하기 (새 창)">
     <span class="kk" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.2C6.7 3.2 2.4 6.5 2.4 10.6c0 2.6 1.6 4.9 4.1 6.3l-1 3.6c-.1.3.2.5.5.4l4.2-2.8c.6.1 1.2.1 1.8.1 5.3 0 9.6-3.3 9.6-7.6S17.3 3.2 12 3.2Z"/></svg></span>
     카톡
   </a>
