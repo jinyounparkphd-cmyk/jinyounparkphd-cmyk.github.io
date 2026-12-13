@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>개인정보처리방침 | 박진윤필가족상담연구소</title>
+<meta name="description" content="박진윤필가족상담연구소의 개인정보처리방침 — 수집 항목, 이용 목적, 보유 기간, 제3자 제공, 정보주체의 권리 안내.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://feelcounseling.kr/privacy.html">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#FBF6ED">
+<style>
+:root{
+  --lavender:#9E8FB2;
+  --lavender-deep:#8A79A5;
+  --cream:#FBF6ED;
+  --cream-2:#F6EFE2;
+  --cream-3:#EDE0CC;
+  --card:#FFFCF7;
+  --rose:#CFAEB6;
+  --rose-deep:#C49AA5;
+  --gold:#B39C7D;
+  --gold-deep:#9E8564;
+  --gold-soft:#E6D7BE;
+  --paper:var(--cream);
+  --paper-2:var(--cream-2);
+  --ink:#2E2637;
+  --ink-2:#514764;
+  --ink-3:#6C6178;
+  --sage-soft:#F1EBF6;
+  --forest:#4A3A6B;
+  --forest-deep:#33264B;
+  --line:rgba(124,99,68,.22);
+  --line-2:rgba(124,99,68,.13);
+  --tint:rgba(158,143,178,.10);
+  --arch:999px 999px 22px 22px;
+  --font-display:"Hahmlet", "Nanum Myeongjo", "Apple SD Gothic Neo", serif;
+  --font-body:"Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+*,*::before,::after{box-sizing:border-box}
+html{ -webkit-text-size-adjust:100%; color-scheme:light; background:var(--paper); scroll-behavior:smooth;}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--font-body);
+  font-size:16.5px;
+  line-height:1.8;
+  letter-spacing:-.012em;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:
+    radial-gradient(120% 60% at 50% -10%, rgba(179,156,125,.14), transparent 60%),
+    radial-gradient(80% 50% at 100% 0%, var(--tint), transparent 70%);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p,ul,ol{margin:0}
+ul,ol{padding:0;list-style:none}
+:focus-visible{outline:2px solid var(--gold-deep);outline-offset:3px;border-radius:4px}
+.wrap{width:100%;max-width:860px;margin-inline:auto;padding-inline:clamp(20px,5vw,44px);position:relative;z-index:1}
+
+/* 헤더 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  padding-top:calc(env(safe-area-inset-top, 0px) + 8px);
+  background:rgba(251,246,237,.9);
+  -webkit-backdrop-filter:saturate(160%) blur(14px);
+  backdrop-filter:saturate(160%) blur(14px);
+  border-bottom:1px solid var(--line-2);
+}
+.bar{display:flex;align-items:center;gap:14px;height:66px}
+.brand{display:flex;align-items:center;gap:10px;min-width:0;flex:1 1 auto}
+.brand img{width:34px;height:34px;object-fit:contain;border-radius:50%;flex:none}
+.brand-name{
+  display:block;font-family:var(--font-display);font-weight:600;
+  font-size:clamp(.98rem,2.7vw,1.06rem);letter-spacing:-.02em;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.home-link{
+  display:inline-flex;align-items:center;gap:6px;flex:none;
+  font-size:.84rem;color:var(--forest);
+  padding:8px 14px;border-radius:999px;
+  border:1px solid var(--line);background:var(--paper);
+}
+.home-link:hover{background:var(--sage-soft);border-color:transparent}
+
+/* 문서 */
+.doc{padding:clamp(30px,6vw,56px) 0 clamp(40px,7vw,64px)}
+.doc-head{margin-bottom:clamp(24px,4vw,34px)}
+.eyebrow{
+  font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--gold-deep);margin-bottom:12px;
+}
+h1{
+  font-family:var(--font-display);
+  font-size:clamp(1.6rem,4.6vw,2.1rem);
+  font-weight:600;letter-spacing:-.03em;line-height:1.35;
+}
+.doc-meta{
+  margin-top:12px;font-size:.84rem;color:var(--ink-3);
+  display:flex;flex-wrap:wrap;gap:4px 14px;
+}
+.doc-lead{
+  margin-top:20px;font-size:.96rem;color:var(--ink-2);
+  padding:16px 18px;border-radius:14px;
+  background:var(--card);border:1px solid var(--line-2);
+  word-break:keep-all;
+}
+.doc-card{
+  margin-top:26px;
+  background:var(--card);
+  border:1px solid var(--line-2);
+  border-radius:20px;
+  padding:clamp(22px,4vw,36px);
+}
+.doc-card > * + *{margin-top:26px}
+section.clause + section.clause{
+  margin-top:26px;
+  padding-top:26px;
+  border-top:1px dashed var(--line-2);
+}
+.clause h2{
+  font-family:var(--font-display);
+  font-size:1.06rem;font-weight:600;letter-spacing:-.02em;
+  color:var(--forest);
+  display:flex;gap:9px;align-items:baseline;
+}
+.clause h2 .no{
+  font-family:var(--font-body);
+  font-size:.74rem;letter-spacing:.06em;
+  color:var(--gold-deep);flex:none;
+}
+.clause p{margin-top:10px;font-size:.93rem;color:var(--ink-2);word-break:keep-all}
+.clause p + p{margin-top:8px}
+.clause ul{margin-top:10px;display:grid;gap:6px}
+.clause li{
+  position:relative;padding-left:1.05em;
+  font-size:.92rem;color:var(--ink-2);line-height:1.75;word-break:keep-all;
+}
+.clause li::before{
+  content:"";position:absolute;left:0;top:.72em;
+  width:4px;height:4px;border-radius:50%;background:var(--rose-deep);
+}
+.clause strong{color:var(--ink);font-weight:600}
+.box{
+  margin-top:14px;padding:16px 18px;border-radius:14px;
+  background:var(--paper-2);border:1px dashed var(--line);
+  font-size:.9rem;color:var(--ink-2);word-break:keep-all;
+}
+.box p + p{margin-top:6px}
+.box b{color:var(--forest);font-weight:600}
+.contact-box{
+  margin-top:18px;padding:16px 18px;border-radius:14px;
+  background:var(--sage-soft);font-size:.9rem;color:var(--ink-2);
+  word-break:keep-all;
+}
+.contact-box a{color:var(--forest);font-weight:600;border-bottom:1px solid var(--gold-soft)}
+.toc{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px}
+.toc a{
+  font-size:.82rem;color:var(--ink-2);
+  padding:7px 13px;border-radius:999px;
+  border:1px solid var(--line);background:var(--paper);
+}
+.toc a:hover{background:var(--sage-soft);border-color:transparent}
+
+/* 푸터 */
+.site-footer{
+  position:relative;z-index:1;
+  background:linear-gradient(180deg,#3B3053 0%, var(--forest-deep) 100%);
+  color:rgba(250,246,238,.78);
+  padding:clamp(34px,5vw,52px) 0 calc(28px + env(safe-area-inset-bottom));
+}
+.footer-brand{display:flex;align-items:center;gap:12px}
+.footer-brand img{width:40px;height:40px;border-radius:50%;background:#FAF6EE;padding:4px;flex:none}
+.footer-name{font-family:var(--font-display);font-size:1rem;color:#FAF6EE;letter-spacing:-.02em}
+.footer-en{font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(250,246,238,.5);margin-top:2px}
+.footer-info{display:grid;gap:6px;font-size:.79rem;line-height:1.85;color:rgba(250,246,238,.58);word-break:keep-all;margin-top:18px}
+.footer-info a{color:rgba(250,246,238,.86);text-decoration:underline;text-decoration-color:rgba(250,246,238,.32);text-underline-offset:3px}
+.footer-info a:hover{color:#FAF6EE}
+.footer-legal{
+  display:flex;flex-wrap:wrap;gap:8px 16px;
+  margin-top:20px;padding-top:16px;
+  border-top:1px solid rgba(250,246,238,.14);
+}
+.footer-legal a{font-size:.8rem;color:rgba(250,246,238,.74);text-decoration:underline;text-decoration-color:rgba(250,246,238,.28);text-underline-offset:3px}
+.footer-legal a:hover{color:#FAF6EE}
+.footer-copy{
+  padding-top:20px;font-size:.74rem;color:rgba(250,246,238,.42);
+  display:flex;flex-wrap:wrap;gap:6px 14px;letter-spacing:.02em;
+}
+.top-link{
+  display:inline-block;margin-top:26px;
+  font-size:.84rem;color:var(--forest);font-weight:600;
+  border-bottom:1px solid var(--gold-soft);
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="박진윤필가족상담연구소 홈">
+      <img src="assets/emblem.png" width="480" height="449" alt="">
+      <span class="brand-name">박진윤필가족상담연구소</span>
+    </a>
+    <a class="home-link" href="index.html">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+      홈으로
+    </a>
+  </div>
+</header>
+
+<main class="doc">
+  <div class="wrap">
+    <div class="doc-head">
+      <p class="eyebrow">Privacy Policy</p>
+      <h1>개인정보처리방침</h1>
+      <p class="doc-meta">
+        <span>박진윤필가족상담연구소</span>
+        <span>시행일 2026년 12월 13일</span>
+      </p>
+      <p class="doc-lead">
+        박진윤필가족상담연구소는 상담을 문의하고 찾아오시는 분들의 개인정보를 소중히 여기며,
+        「개인정보 보호법」 등 관련 법령을 따릅니다. 이 방침은 어떤 정보를 어떤 목적으로 받고,
+        얼마 동안 보관하며, 어떻게 지키는지를 안내합니다.
+      </p>
+    </div>
+
+    <div class="doc-card">
+
+      <section class="clause" id="items">
+        <h2><span class="no">01</span>수집하는 개인정보 항목</h2>
+        <p>상담 문의와 예약, 상담 진행을 위해 아래의 정보를 받습니다.</p>
+        <ul>
+          <li>성명</li>
+          <li>연락처(전화번호, 이메일 주소)</li>
+          <li>상담 문의 및 예약 과정에서 이용자가 자발적으로 제공한 내용</li>
+        </ul>
+        <div class="box">
+          <p>홈페이지는 방문자의 개인정보를 자동으로 수집하지 않습니다. 문의는 전화·카카오톡·이메일로 받으며, 상담에 필요한 정보만 요청합니다.</p>
+        </div>
+      </section>
+
+      <section class="clause" id="purpose">
+        <h2><span class="no">02</span>개인정보의 수집·이용 목적</h2>
+        <ul>
+          <li>상담 예약 및 일정 안내</li>
+          <li>상담 진행과 사후 연락</li>
+          <li>상담 관련 문의에 대한 응대</li>
+        </ul>
+        <p>위 목적과 다른 용도로는 이용하지 않으며, 다른 용도가 필요할 때에는 미리 동의를 받습니다.</p>
+      </section>
+
+      <section class="clause" id="retention">
+        <h2><span class="no">03</span>개인정보의 보유 및 이용 기간</h2>
+        <p>상담 종료 후 <strong>5년간</strong> 보관한 뒤 파기합니다. 관련 법령에 따라 별도의 보존 의무가 있는 경우에는 그 기간 동안 보관합니다.</p>
+        <p>보관 기간이 지나거나 처리 목적을 달성한 개인정보는 지체 없이 파기합니다.</p>
+      </section>
+
+      <section class="clause" id="third-party">
+        <h2><span class="no">04</span>개인정보의 제3자 제공</h2>
+        <p>원칙적으로 이용자의 개인정보를 제3자에게 제공하지 않습니다. 다만 아래의 경우에는 예외로 합니다.</p>
+        <ul>
+          <li>이용자가 사전에 동의한 경우</li>
+          <li>법령에 따라 제공을 요구받은 경우</li>
+          <li>내담자 본인이나 다른 사람의 생명·안전에 급박한 위험이 있어 필요한 경우</li>
+        </ul>
+      </section>
+
+      <section class="clause" id="destroy">
+        <h2><span class="no">05</span>개인정보의 파기 절차와 방법</h2>
+        <ul>
+          <li>종이에 기록된 정보는 분쇄하거나 소각합니다.</li>
+          <li>전자적 파일 형태의 정보는 복구할 수 없는 방법으로 삭제합니다.</li>
+        </ul>
+      </section>
+
+      <section class="clause" id="rights">
+        <h2><span class="no">06</span>정보주체의 권리</h2>
+        <p>이용자는 언제든지 자신의 개인정보에 대해 아래의 권리를 행사할 수 있습니다.</p>
+        <ul>
+          <li>개인정보 열람 요청</li>
+          <li>오류가 있는 경우 정정 요청</li>
+          <li>삭제 요청</li>
+          <li>처리정지 요청</li>
+        </ul>
+        <p>권리 행사는 전화나 이메일로 요청하실 수 있으며, 본인 확인 후 지체 없이 처리하겠습니다.</p>
+      </section>
+
+      <section class="clause" id="entrust">
+        <h2><span class="no">07</span>개인정보 처리의 위탁</h2>
+        <p>현재 상담과 홈페이지 운영에 관한 개인정보 처리 업무를 외부에 위탁하고 있지 않습니다.</p>
+      </section>
+
+      <section class="clause" id="officer">
+        <h2><span class="no">08</span>개인정보 보호책임자</h2>
+        <p>개인정보 처리에 관한 문의, 열람·정정·삭제 요청은 아래로 연락해 주세요.</p>
+        <div class="contact-box">
+          <p><b>개인정보 보호책임자</b> 박진윤 (박진윤필가족상담연구소 대표)</p>
+          <p>전화 <a href="tel:010-5965-3175">010-5965-3175</a> · 이메일 <a href="mailto:jinyoun.park.phd@gmail.com">jinyoun.park.phd@gmail.com</a></p>
+        </div>
+      </section>
+
+      <section class="clause" id="change">
+        <h2><span class="no">09</span>방침의 변경</h2>
+        <p>이 방침의 내용이 바뀌는 경우에는 시행 전에 홈페이지를 통해 안내드립니다.</p>
+        <p>공고일 2026년 12월 13일 · 시행일 2026년 12월 13일</p>
+      </section>
+
+    </div>
+
+    <a class="top-link" href="index.html">← 홈으로 돌아가기</a>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-brand">
+      <img src="assets/emblem.png" width="480" height="449" alt="">
+      <div>
+        <p class="footer-name">박진윤필가족상담연구소</p>
+        <p class="footer-en">Dr. Park Feel Family Counseling Center</p>
+      </div>
+    </div>
+
+    <div class="footer-info">
+      <span>상호 박진윤필가족상담연구소 · 대표 박진윤</span>
+      <span>사업자등록번호 856-98-01850</span>
+      <span>경기 남양주시 다산순환로 20, 다산현대프리미어캠퍼스몰 C동 4층 CA-04-015호</span>
+      <span>전화 <a href="tel:010-5965-3175">010-5965-3175</a></span>
+      <span>이메일 <a href="mailto:jinyoun.park.phd@gmail.com">jinyoun.park.phd@gmail.com</a></span>
+    </div>
+
+    <nav class="footer-legal" aria-label="약관 및 정책">
+      <a href="privacy.html">개인정보처리방침</a>
+      <a href="policy.html">상담 이용 규정</a>
+      <a href="policy.html#ethics">상담 윤리 및 비밀보장</a>
+    </nav>
+
+    <div class="footer-copy">
+      <span>© 2026 박진윤필가족상담연구소</span>
+      <span>상담 내용은 상담 윤리강령에 따라 비밀이 보장되며, 법령상 예외가 있는 경우 상담 전에 안내드립니다.</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
