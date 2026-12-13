@@ -1124,6 +1124,37 @@ section[id],main{scroll-margin-top:calc(var(--header-h) + env(safe-area-inset-to
   color:var(--ink-3);
   word-break:keep-all;
 }
+/* 좁은 폭: 표를 세로로 펼쳐 가격이 잘리지 않게 한다 */
+@media (max-width:600px){
+  .fee-table{min-width:0;width:100%;font-size:.95rem}
+  .fee-table thead{
+    position:absolute;width:1px;height:1px;overflow:hidden;
+    clip-path:inset(50%);white-space:nowrap;
+  }
+  .fee-table,.fee-table tbody,.fee-table tr,.fee-table th,.fee-table td{display:block}
+  .fee-table tbody tr{
+    padding:14px 16px;
+    border-bottom:1px solid var(--line-2);
+  }
+  .fee-table tbody tr:last-child{border-bottom:0}
+  .fee-table tbody th,.fee-table tbody td{padding:0;border:0}
+  .fee-table tbody th{margin-bottom:4px}
+  .fee-table tbody td{
+    display:flex;
+    justify-content:space-between;
+    gap:14px;
+    font-size:.88rem;
+    line-height:1.65;
+  }
+  .fee-table tbody td + td{margin-top:2px}
+  .fee-table tbody td::before{
+    content:attr(data-label);
+    flex:none;
+    font-size:.8rem;
+    color:var(--ink-3);
+    letter-spacing:.06em;
+  }
+}
 
 /* ============ 오시는 길 / 문의 ============ */
 .contact-grid{
@@ -2309,33 +2340,33 @@ body::before{
             <tbody>
               <tr>
                 <th scope="row">개인 심리상담</th>
-                <td>50분</td>
-                <td>80,000원</td>
+                <td data-label="시간">50분</td>
+                <td data-label="비용">80,000원</td>
               </tr>
               <tr>
                 <th scope="row">부부·커플 상담</th>
-                <td>60분</td>
-                <td>100,000원</td>
+                <td data-label="시간">60분</td>
+                <td data-label="비용">100,000원</td>
               </tr>
               <tr>
                 <th scope="row">가족상담</th>
-                <td>60분</td>
-                <td>100,000원</td>
+                <td data-label="시간">60분</td>
+                <td data-label="비용">100,000원</td>
               </tr>
               <tr>
                 <th scope="row">상담자 슈퍼비전(개인·집단)</th>
-                <td>50분</td>
-                <td>80,000원</td>
+                <td data-label="시간">50분</td>
+                <td data-label="비용">80,000원</td>
               </tr>
               <tr>
                 <th scope="row">심리검사 및 해석상담</th>
-                <td>해석상담 50분</td>
-                <td>검사 실구매액 + 해석비 80,000원</td>
+                <td data-label="시간">해석상담 50분</td>
+                <td data-label="비용">검사 실구매액 + 해석비 80,000원</td>
               </tr>
               <tr>
                 <th scope="row">기관 교육·특강</th>
-                <td>협의</td>
-                <td>별도 문의</td>
+                <td data-label="시간">협의</td>
+                <td data-label="비용">별도 문의</td>
               </tr>
             </tbody>
           </table>
