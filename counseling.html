@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>심리상담 — 개인·부부·가족·청소년 | 박진윤필가족상담연구소</title>
-<meta name="description" content="남양주 다산동 박진윤필가족상담연구소의 심리상담 안내. 개인·부부·가족·청소년·부모 상담과 에니어그램·MBTI·TCI·MMPI·진로탐색검사, 해석상담 50분, 줌 비대면 상담. 문의 010-5965-3175.">
-<meta name="keywords" content="심리상담, 남양주 심리상담, 다산동 심리상담, 부부상담, 가족상담, 청소년 상담, 에니어그램, 심리검사, 박진윤">
+<meta name="description" content="남양주 다산동 박진윤필가족상담연구소의 심리상담 안내. 개인·부부·가족·청소년·부모 상담과 에니어그램·MBTI·TCI·MMPI·진로탐색·SCT·HTP·지능검사, 해석상담 50분, 줌 비대면 상담. 문의 010-5965-3175.">
+<meta name="keywords" content="심리상담, 남양주 심리상담, 다산동 심리상담, 부부상담, 가족상담, 청소년 상담, 부모 상담, 에니어그램, 심리검사, SCT, HTP, 지능검사, 박진윤">
 <meta name="author" content="박진윤">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://feelcounseling.kr/counseling.html">
@@ -19,7 +19,7 @@
 <meta property="og:site_name" content="박진윤필가족상담연구소">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="심리상담 — 개인·부부·가족·청소년 | 박진윤필가족상담연구소">
-<meta property="og:description" content="개인·부부·가족·청소년·부모 상담과 에니어그램·MBTI·TCI·MMPI·진로탐색검사. 해석상담 50분, 줌 비대면 상담.">
+<meta property="og:description" content="개인·부부·가족·청소년·부모 상담과 에니어그램·MBTI·TCI·MMPI·진로탐색·SCT·HTP·지능검사. 해석상담 50분, 줌 비대면 상담.">
 <meta property="og:url" content="https://feelcounseling.kr/counseling.html">
 <meta property="og:image" content="https://feelcounseling.kr/assets/room-hero-ghibli-v2.jpg">
 <meta property="og:image:alt" content="햇살이 드는 상담실 풍경을 수채화로 그린 그림">
@@ -27,7 +27,7 @@
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="심리상담 — 개인·부부·가족·청소년 | 박진윤필가족상담연구소">
-<meta name="twitter:description" content="개인·부부·가족·청소년·부모 상담과 에니어그램·MBTI·TCI·MMPI·진로탐색검사. 해석상담 50분, 줌 비대면 상담.">
+<meta name="twitter:description" content="개인·부부·가족·청소년·부모 상담과 에니어그램·MBTI·TCI·MMPI·진로탐색·SCT·HTP·지능검사. 해석상담 50분, 줌 비대면 상담.">
 <meta name="twitter:image" content="https://feelcounseling.kr/assets/room-hero-ghibli-v2.jpg">
 
 <style>
@@ -1875,6 +1875,56 @@ body::before{
   .book-card{flex-direction:column}
 }
 
+/* 저서·공저·공역서 묶음 */
+.book-group{min-width:0}
+.sec-head + .book-group{margin-top:26px}
+.book-group + .book-group{margin-top:36px}
+.bg-title{
+  display:flex;align-items:center;gap:10px;margin:0;
+  font-family:var(--font-display);font-weight:600;
+  font-size:1.04rem;letter-spacing:-.02em;color:var(--ink);
+}
+.bg-title .bg-k,.bg-title .bg-n{flex:none}
+.bg-title .bg-n{font-size:.76rem;font-weight:500;letter-spacing:0;color:var(--ink-3)}
+.bg-title::after{content:"";order:1;flex:1;height:1px;background:var(--line-2)}
+.book-group .book-grid{margin-top:14px}
+.book-group .book-grid .book-card:nth-child(3n+2) .spine{background:linear-gradient(135deg,var(--lavender-deep),#BCACCC)}
+.book-group .book-grid .book-card:nth-child(3n) .spine{background:linear-gradient(135deg,var(--gold-deep),#CBB697)}
+.book-meta{
+  margin-top:6px;font-size:.82rem;color:var(--ink-3);line-height:1.7;
+  word-break:keep-all;font-variant-numeric:tabular-nums;
+}
+.book-buy-row{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:10px}
+.book-buy{
+  display:inline-flex;align-items:center;gap:4px;margin-top:10px;
+  font-size:.82rem;font-weight:600;color:var(--forest);
+  border-bottom:1px solid var(--gold-soft);padding-bottom:1px;word-break:keep-all;
+}
+.book-buy-row .book-buy{margin-top:0}
+.book-buy svg{flex:none;opacity:.8}
+.book-buy:hover{color:var(--lavender-ink)}
+
+/* 연구논문 목록 */
+.paper-group{min-width:0}
+.sec-head + .paper-group{margin-top:26px}
+.paper-group + .paper-group{margin-top:36px}
+.paper-list{margin-top:14px;border-top:1px solid var(--line-2);list-style:none}
+.paper-list li{
+  display:grid;grid-template-columns:46px minmax(0,1fr);gap:0 14px;
+  padding:14px 2px;border-bottom:1px solid var(--line-2);
+}
+.paper-year{
+  font-size:.86rem;font-weight:600;color:var(--gold-ink);
+  font-variant-numeric:tabular-nums;line-height:1.7;
+}
+.paper-txt{min-width:0}
+.paper-title{
+  display:block;font-family:var(--font-display);font-size:.98rem;
+  line-height:1.65;color:var(--ink);word-break:keep-all;
+}
+.paper-src{display:block;margin-top:3px;font-size:.82rem;color:var(--ink-3);line-height:1.7;word-break:keep-all}
+@media (min-width:720px){.paper-list li{grid-template-columns:54px minmax(0,1fr);padding:15px 2px}}
+
 /* 링크 카드 */
 .link-grid{display:grid;gap:14px;margin-top:26px}
 .link-card{
@@ -2107,7 +2157,7 @@ body::before{
             <li>MBTI 커플 성격차이검사·에니어그램으로 서로의 기질과 대화 방식을 이해하고 싶을 때</li>
           </ul>
           <p class="panel-note">
-            1급 부부상담전문가·수퍼바이저 자격을 바탕으로 진행하며, <strong>MBTI 커플 성격차이검사</strong>·<strong>에니어그램 성격유형검사</strong>
+            1급 부부상담전문가·슈퍼바이저 자격을 바탕으로 진행하며, <strong>MBTI 커플 성격차이검사</strong>·<strong>에니어그램 성격유형검사</strong>
             해석 및 줌(Zoom) 비대면 상담도 가능합니다.
           </p>
           <p class="price-pill"><span>60분</span><span>100,000원</span></p>
@@ -2168,10 +2218,10 @@ body::before{
             <li>부모교육 · 사춘기 자녀와의 소통 조율이 필요할 때</li>
           </ul>
           <p class="panel-note">
-            남양주시청소년상담실 상담팀장·경기도청소년종합상담실 상담부장 경력과 저서 『에니어그램 육아 — 말 통하는 부모, 성장하는 아이』를 바탕으로,
+            남양주시청소년상담실 상담팀장·경기도청소년종합상담실 상담부장 경력과 공역서 『에니어그램 육아 — 말 통하는 부모, 성장하는 아이』를 바탕으로,
             청소년·부모 심리상담, 진로 상담, 심리검사를 줌(Zoom) 비대면으로도 함께 진행합니다.
           </p>
-          <p class="panel-note" style="margin-top:18px">청소년 상담·부모 상담의 시간과 비용은 아래 '상담 시간과 비용' 표를 참고해 주세요. 상황에 따라 달라질 수 있는 부분은 문의 시 자세히 안내드립니다.</p>
+          <p class="panel-note" style="margin-top:18px">청소년 상담은 50분 80,000원, 부모님이 함께 오시는 부모 동반 상담은 60분 100,000원입니다. 자세한 내용은 아래 '상담 시간과 비용' 표를 참고해 주세요. 상황에 따라 달라질 수 있는 부분은 문의 시 자세히 안내드립니다.</p>
         </div>
       </div>
     </div>
@@ -2184,7 +2234,7 @@ body::before{
         <p class="sec-num">05 — Psychological Assessment</p>
         <h2 id="testsTitle">심리검사 및 해석상담</h2>
         <p class="sec-desc">
-          다섯 가지 검사 가운데 지금의 목적에 맞는 것을 함께 고르고, 해석상담 50분을 함께 진행합니다.
+          여덟 가지 검사 가운데 지금의 목적에 맞는 것을 함께 고르고, 해석상담 50분을 함께 진행합니다.
         </p>
       </div>
 
@@ -2208,6 +2258,18 @@ body::before{
         <div class="test-card">
           <h3>진로탐색검사</h3>
           <p>청소년과 성인의 진로 흥미·적성을 살펴 진로 상담과 연결합니다.</p>
+        </div>
+        <div class="test-card">
+          <h3>SCT(문장완성검사)</h3>
+          <p>짧게 주어진 문장을 이어 쓰며 지금의 마음과 관계, 관심사를 살펴봅니다.</p>
+        </div>
+        <div class="test-card">
+          <h3>HTP(집-나무-사람 그림검사)</h3>
+          <p>집·나무·사람을 그려 보며 나를 둘러싼 환경과 관계에서의 마음을 살펴봅니다.</p>
+        </div>
+        <div class="test-card">
+          <h3>지능검사</h3>
+          <p>인지 능력의 여러 영역을 살펴 학습과 진로 상담에 참고합니다. 대상 연령에 맞는 검사를 상담 시 함께 정합니다.</p>
         </div>
       </div>
 
@@ -2255,6 +2317,16 @@ body::before{
               <td data-label="비용">100,000원</td>
             </tr>
             <tr>
+              <th scope="row">청소년·부모 상담 (개인)</th>
+              <td data-label="시간">50분</td>
+              <td data-label="비용">80,000원</td>
+            </tr>
+            <tr>
+              <th scope="row">청소년·부모 상담 (부모 동반)</th>
+              <td data-label="시간">60분</td>
+              <td data-label="비용">100,000원</td>
+            </tr>
+            <tr>
               <th scope="row">상담자 슈퍼비전(개인)</th>
               <td data-label="시간">50분</td>
               <td data-label="비용">80,000원</td>
@@ -2278,7 +2350,7 @@ body::before{
         </table>
       </div>
 
-      <p class="fee-note reveal">검사 종류: 에니어그램 성격유형검사 · MBTI · TCI · MMPI · 진로탐색검사</p>
+      <p class="fee-note reveal">검사 종류: 에니어그램 성격유형검사 · MBTI · TCI · MMPI · 진로탐색검사 · SCT(문장완성검사) · HTP(집-나무-사람 그림검사) · 지능검사</p>
       <p class="fee-note reveal">심리검사는 검사 도구의 실구매액에 해석상담 비용(50분 80,000원)이 더해집니다. 검사별 소요 시간은 상담 시 안내드립니다.</p>
       <p class="fee-note reveal">카드와 현금 모두 결제 가능합니다.</p>
     </div>

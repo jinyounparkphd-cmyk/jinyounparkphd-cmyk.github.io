@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>연구·저술 — 저서·연구논문·심리학 칼럼 | 박진윤필가족상담연구소</title>
-<meta name="description" content="박진윤 소장의 저서 『에니어그램 육아』, 『역동적 가족치료의 실제』, 『한국형 에니어그램 용어사전』과 에니어그램·가족상담 연구논문, 네이버 블로그 심리학 칼럼 안내.">
-<meta name="keywords" content="박진윤 저서, 에니어그램 육아, 역동적 가족치료의 실제, 한국형 에니어그램 용어사전, 심리학 칼럼, 연구논문">
+<meta name="description" content="박진윤 소장의 저서·공저·공역서 12권(출판사·출판연도·교보문고 링크)과 에니어그램·가족상담 연구논문 11편, 네이버 블로그 심리학 칼럼 안내.">
+<meta name="keywords" content="박진윤 저서, 박진윤 역서, 에니어그램 육아, 역동적 가족치료의 실제, 한국형에니어그램 용어사전, 식탁 위로 올라온 에니어그램, 에니어그램연구 논문, 심리학 칼럼">
 <meta name="author" content="박진윤">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://feelcounseling.kr/research.html">
@@ -18,16 +18,16 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="박진윤필가족상담연구소">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:title" content="연구·저술 — 저서·연구논문·심리학 칼럼 | 박진윤필가족상담연구소">
-<meta property="og:description" content="저서 『에니어그램 육아』·『역동적 가족치료의 실제』·『한국형 에니어그램 용어사전』과 연구논문, 블로그 칼럼.">
+<meta property="og:title" content="연구·저술 — 저서·역서·연구논문·심리학 칼럼 | 박진윤필가족상담연구소">
+<meta property="og:description" content="저서·공저·공역서 12권과 연구논문 11편, 블로그 칼럼. 출판사·출판연도와 교보문고 링크까지.">
 <meta property="og:url" content="https://feelcounseling.kr/research.html">
 <meta property="og:image" content="https://feelcounseling.kr/assets/room-hero-ghibli-v2.jpg">
 <meta property="og:image:alt" content="햇살이 드는 상담실 풍경을 수채화로 그린 그림">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="연구·저술 — 저서·연구논문·심리학 칼럼 | 박진윤필가족상담연구소">
-<meta name="twitter:description" content="저서 『에니어그램 육아』·『역동적 가족치료의 실제』·『한국형 에니어그램 용어사전』과 연구논문, 블로그 칼럼.">
+<meta name="twitter:title" content="연구·저술 — 저서·역서·연구논문·심리학 칼럼 | 박진윤필가족상담연구소">
+<meta name="twitter:description" content="저서·공저·공역서 12권과 연구논문 11편, 블로그 칼럼. 출판사·출판연도와 교보문고 링크까지.">
 <meta name="twitter:image" content="https://feelcounseling.kr/assets/room-hero-ghibli-v2.jpg">
 
 <style>
@@ -1875,6 +1875,56 @@ body::before{
   .book-card{flex-direction:column}
 }
 
+/* 저서·공저·공역서 묶음 */
+.book-group{min-width:0}
+.sec-head + .book-group{margin-top:26px}
+.book-group + .book-group{margin-top:36px}
+.bg-title{
+  display:flex;align-items:center;gap:10px;margin:0;
+  font-family:var(--font-display);font-weight:600;
+  font-size:1.04rem;letter-spacing:-.02em;color:var(--ink);
+}
+.bg-title .bg-k,.bg-title .bg-n{flex:none}
+.bg-title .bg-n{font-size:.76rem;font-weight:500;letter-spacing:0;color:var(--ink-3)}
+.bg-title::after{content:"";order:1;flex:1;height:1px;background:var(--line-2)}
+.book-group .book-grid{margin-top:14px}
+.book-group .book-grid .book-card:nth-child(3n+2) .spine{background:linear-gradient(135deg,var(--lavender-deep),#BCACCC)}
+.book-group .book-grid .book-card:nth-child(3n) .spine{background:linear-gradient(135deg,var(--gold-deep),#CBB697)}
+.book-meta{
+  margin-top:6px;font-size:.82rem;color:var(--ink-3);line-height:1.7;
+  word-break:keep-all;font-variant-numeric:tabular-nums;
+}
+.book-buy-row{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:10px}
+.book-buy{
+  display:inline-flex;align-items:center;gap:4px;margin-top:10px;
+  font-size:.82rem;font-weight:600;color:var(--forest);
+  border-bottom:1px solid var(--gold-soft);padding-bottom:1px;word-break:keep-all;
+}
+.book-buy-row .book-buy{margin-top:0}
+.book-buy svg{flex:none;opacity:.8}
+.book-buy:hover{color:var(--lavender-ink)}
+
+/* 연구논문 목록 */
+.paper-group{min-width:0}
+.sec-head + .paper-group{margin-top:26px}
+.paper-group + .paper-group{margin-top:36px}
+.paper-list{margin-top:14px;border-top:1px solid var(--line-2);list-style:none}
+.paper-list li{
+  display:grid;grid-template-columns:46px minmax(0,1fr);gap:0 14px;
+  padding:14px 2px;border-bottom:1px solid var(--line-2);
+}
+.paper-year{
+  font-size:.86rem;font-weight:600;color:var(--gold-ink);
+  font-variant-numeric:tabular-nums;line-height:1.7;
+}
+.paper-txt{min-width:0}
+.paper-title{
+  display:block;font-family:var(--font-display);font-size:.98rem;
+  line-height:1.65;color:var(--ink);word-break:keep-all;
+}
+.paper-src{display:block;margin-top:3px;font-size:.82rem;color:var(--ink-3);line-height:1.7;word-break:keep-all}
+@media (min-width:720px){.paper-list li{grid-template-columns:54px minmax(0,1fr);padding:15px 2px}}
+
 /* 링크 카드 */
 .link-grid{display:grid;gap:14px;margin-top:26px}
 .link-card{
@@ -2027,11 +2077,11 @@ body::before{
       <h1 id="pageTitle">연구·저술</h1>
       <p class="page-lead">
         <strong>에니어그램과 가족상담을 연구하고, 그 이야기를 책과 글로 씁니다.</strong><br>
-        지금까지 낸 저서와 연구논문, 그리고 관계·부부·가족을 주제로 블로그에 연재하는 글을 한자리에 모았습니다.
+        지금까지 낸 저서·공저·공역서 12권과 연구논문 11편, 그리고 관계·부부·가족을 주제로 블로그에 연재하는 글을 한자리에 모았습니다.
       </p>
 
       <div class="page-chips" aria-label="이 페이지의 목차">
-        <a href="#books">저서</a>
+        <a href="#books">저서·역서</a>
         <a href="#papers">연구논문</a>
         <a href="#columns">심리학 칼럼</a>
         <a href="#more">더 보기</a>
@@ -2044,31 +2094,130 @@ body::before{
     <div class="wrap">
       <div class="sec-head reveal">
         <p class="sec-num">01 — Books</p>
-        <h2 id="booksTitle">저서</h2>
+        <h2 id="booksTitle">저서·공저·공역서</h2>
         <p class="sec-desc">
-          에니어그램과 가족치료를 주제로 낸 책입니다.
+          에니어그램과 가족상담을 주제로 낸 책 12권을 저서·공저·공역서로 나누어 정리했습니다.
+          출판사와 출판연도를 함께 적었고, 교보문고에서 확인되는 책은 바로 보실 수 있게 링크했습니다.
         </p>
       </div>
 
-      <div class="book-grid reveal">
-        <div class="book-card">
-          <span class="spine" aria-hidden="true"></span>
-          <div class="bc-txt">
-            <p class="book-title">『에니어그램 육아』</p>
-            <p class="book-sub">말 통하는 부모, 성장하는 아이</p>
-          </div>
+      <div class="book-group reveal">
+        <h3 class="bg-title"><span class="bg-k">저서</span><span class="bg-n">1권</span></h3>
+        <div class="book-grid">
+          <article class="book-card">
+            <span class="spine" aria-hidden="true"></span>
+            <div class="bc-txt">
+              <p class="book-title">『대학생 진로 포트폴리오』</p>
+              <p class="book-meta">한국에니어그램교육연구소 · 2010</p>
+            </div>
+          </article>
         </div>
-        <div class="book-card">
-          <span class="spine" aria-hidden="true"></span>
-          <div class="bc-txt">
-            <p class="book-title">『역동적 가족치료의 실제』</p>
-          </div>
+      </div>
+
+      <div class="book-group reveal">
+        <h3 class="bg-title"><span class="bg-k">공저</span><span class="bg-n">6권</span></h3>
+        <div class="book-grid">
+          <article class="book-card">
+            <span class="spine" aria-hidden="true"></span>
+            <div class="bc-txt">
+              <p class="book-title">『역동적 가족치료의 실제』</p>
+              <p class="book-meta">한국에니어그램교육연구소 · 2014</p>
+            </div>
+          </article>
+          <article class="book-card">
+            <span class="spine" aria-hidden="true"></span>
+            <div class="bc-txt">
+              <p class="book-title">『한국형에니어그램 용어사전』</p>
+              <p class="book-meta">한국에니어그램교육연구소 · 2014</p>
+              <a class="book-buy" href="https://product.kyobobook.co.kr/detail/S000001862670" target="_blank" rel="noopener noreferrer">교보문고에서 보기
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+              </a>
+            </div>
+          </article>
+          <article class="book-card">
+            <span class="spine" aria-hidden="true"></span>
+            <div class="bc-txt">
+              <p class="book-title">『에니어그램과 진로지도』</p>
+              <p class="book-meta">한국에니어그램교육연구소 · 2012</p>
+              <span class="book-buy-row">
+                <a class="book-buy" href="https://product.kyobobook.co.kr/detail/S000001584483" target="_blank" rel="noopener noreferrer">교보문고
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+                </a>
+                <a class="book-buy" href="https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013252882" target="_blank" rel="noopener noreferrer">eBook
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+                </a>
+              </span>
+            </div>
+          </article>
+          <article class="book-card">
+            <span class="spine" aria-hidden="true"></span>
+            <div class="bc-txt">
+              <p class="book-title">『교육심리학』</p>
+              <p class="book-meta">성신여자대학교 출판부 · 2010</p>
+            </div>
+          </article>
+          <article class="book-card">
+            <span class="spine" aria-hidden="true"></span>
+            <div class="bc-txt">
+              <p class="book-title">『학생이해를 위한 진로상담』</p>
+              <p class="book-meta">한국교육개발원 · 2000</p>
+            </div>
+          </article>
+          <article class="book-card">
+            <span class="spine" aria-hidden="true"></span>
+            <div class="bc-txt">
+              <p class="book-title">『상담사례연구』</p>
+              <p class="book-meta">경기도청소년종합상담실 · 2000</p>
+            </div>
+          </article>
         </div>
-        <div class="book-card">
-          <span class="spine" aria-hidden="true"></span>
-          <div class="bc-txt">
-            <p class="book-title">『한국형 에니어그램 용어사전』</p>
-          </div>
+      </div>
+
+      <div class="book-group reveal">
+        <h3 class="bg-title"><span class="bg-k">공역서</span><span class="bg-n">5권</span></h3>
+        <div class="book-grid">
+          <article class="book-card">
+            <span class="spine" aria-hidden="true"></span>
+            <div class="bc-txt">
+              <p class="book-title">『에니어그램 육아』</p>
+              <p class="book-sub">말 통하는 부모, 성장하는 아이</p>
+              <p class="book-meta">한국에니어그램교육연구소 · 2023</p>
+              <a class="book-buy" href="https://product.kyobobook.co.kr/detail/S000211969202" target="_blank" rel="noopener noreferrer">교보문고에서 보기
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+              </a>
+            </div>
+          </article>
+          <article class="book-card">
+            <span class="spine" aria-hidden="true"></span>
+            <div class="bc-txt">
+              <p class="book-title">『식탁 위로 올라온 에니어그램』</p>
+              <p class="book-meta">한국에니어그램교육연구소 · 2022</p>
+              <a class="book-buy" href="https://product.kyobobook.co.kr/detail/S000001862687" target="_blank" rel="noopener noreferrer">교보문고에서 보기
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+              </a>
+            </div>
+          </article>
+          <article class="book-card">
+            <span class="spine" aria-hidden="true"></span>
+            <div class="bc-txt">
+              <p class="book-title">『에니어그램과 행복』</p>
+              <p class="book-meta">한국에니어그램교육연구소 · 2012</p>
+            </div>
+          </article>
+          <article class="book-card">
+            <span class="spine" aria-hidden="true"></span>
+            <div class="bc-txt">
+              <p class="book-title">『신성한 사고의 에니어그램』</p>
+              <p class="book-meta">한국에니어그램교육연구소 · 2012</p>
+            </div>
+          </article>
+          <article class="book-card">
+            <span class="spine" aria-hidden="true"></span>
+            <div class="bc-txt">
+              <p class="book-title">『에니어그램 성격유형』</p>
+              <p class="book-meta">학지사 · 2006</p>
+            </div>
+          </article>
         </div>
       </div>
     </div>
@@ -2081,13 +2230,97 @@ body::before{
         <p class="sec-num">02 — Papers</p>
         <h2 id="papersTitle">연구논문</h2>
         <p class="sec-desc">
-          에니어그램과 가족상담 관련 연구논문 다수를 발표했습니다.
+          학위논문 2편과 학술논문 9편, 모두 11편을 발표했습니다. 에니어그램과 가족·청소년 상담을 주제로 한 글입니다.
         </p>
       </div>
-      <div class="detail reveal" style="margin-top:8px">
-        <p class="panel-note">
-          에니어그램과 가족상담 관련 연구논문 다수
-        </p>
+
+      <div class="paper-group reveal">
+        <h3 class="bg-title"><span class="bg-k">학위논문</span><span class="bg-n">2편</span></h3>
+        <ul class="paper-list">
+          <li>
+            <span class="paper-year">2003</span>
+            <span class="paper-txt">
+              <span class="paper-title">집단상담 참가자의 개인주의-집단주의 성향, 상담자 역할기대 및 치료적 요인 연구</span>
+              <span class="paper-src">숙명여자대학교 박사학위 논문</span>
+            </span>
+          </li>
+          <li>
+            <span class="paper-year">1991</span>
+            <span class="paper-txt">
+              <span class="paper-title">집단상담이 여대생의 자아실현 및 인간관계에 미치는 영향</span>
+              <span class="paper-src">성신여자대학교 석사학위 논문</span>
+            </span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="paper-group reveal">
+        <h3 class="bg-title"><span class="bg-k">학술논문</span><span class="bg-n">9편</span></h3>
+        <ul class="paper-list">
+          <li>
+            <span class="paper-year">2018</span>
+            <span class="paper-txt">
+              <span class="paper-title">에니어그램과 4차 산업혁명</span>
+              <span class="paper-src">에니어그램연구, 기조논문</span>
+            </span>
+          </li>
+          <li>
+            <span class="paper-year">2016</span>
+            <span class="paper-txt">
+              <span class="paper-title">국립정신병원 간호사들의 성격유형과 직무스트레스 연구</span>
+              <span class="paper-src">에니어그램연구, 제12권 2호</span>
+            </span>
+          </li>
+          <li>
+            <span class="paper-year">2012</span>
+            <span class="paper-txt">
+              <span class="paper-title">에니어그램 유형별 직업선호 및 직업가치에 관한 연구</span>
+              <span class="paper-src">에니어그램연구, 제8권 2호</span>
+            </span>
+          </li>
+          <li>
+            <span class="paper-year">2010</span>
+            <span class="paper-txt">
+              <span class="paper-title">에니어그램을 활용한 프로그램 개발의 시안 연구</span>
+              <span class="paper-src">에니어그램연구, 제7권 2호</span>
+            </span>
+          </li>
+          <li>
+            <span class="paper-year">2010</span>
+            <span class="paper-txt">
+              <span class="paper-title">에니어그램 집단상담 프로그램이 보호관찰 청소년의 심리적 적응에 미치는 영향</span>
+              <span class="paper-src">에니어그램연구, 제7권 1호</span>
+            </span>
+          </li>
+          <li>
+            <span class="paper-year">2008</span>
+            <span class="paper-txt">
+              <span class="paper-title">성격유형으로 본 한국인의 정서</span>
+              <span class="paper-src">에니어그램연구, 제5권 2호</span>
+            </span>
+          </li>
+          <li>
+            <span class="paper-year">2008</span>
+            <span class="paper-txt">
+              <span class="paper-title">에니어그램 진로교육</span>
+              <span class="paper-src">에니어그램연구, 제4권 2호</span>
+            </span>
+          </li>
+          <li>
+            <span class="paper-year">2008</span>
+            <span class="paper-txt">
+              <span class="paper-title">에니어그램 코칭</span>
+              <span class="paper-src">2008 공동학술대회</span>
+            </span>
+          </li>
+          <li>
+            <span class="paper-year">2007</span>
+            <span class="paper-txt">
+              <span class="paper-title">에니어그램과 진로지도</span>
+              <span class="paper-src">에니어그램연구, 제4권 2호</span>
+            </span>
+          </li>
+        </ul>
       </div>
     </div>
   </section>

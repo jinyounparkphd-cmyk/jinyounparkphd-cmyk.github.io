@@ -1875,6 +1875,56 @@ body::before{
   .book-card{flex-direction:column}
 }
 
+/* 저서·공저·공역서 묶음 */
+.book-group{min-width:0}
+.sec-head + .book-group{margin-top:26px}
+.book-group + .book-group{margin-top:36px}
+.bg-title{
+  display:flex;align-items:center;gap:10px;margin:0;
+  font-family:var(--font-display);font-weight:600;
+  font-size:1.04rem;letter-spacing:-.02em;color:var(--ink);
+}
+.bg-title .bg-k,.bg-title .bg-n{flex:none}
+.bg-title .bg-n{font-size:.76rem;font-weight:500;letter-spacing:0;color:var(--ink-3)}
+.bg-title::after{content:"";order:1;flex:1;height:1px;background:var(--line-2)}
+.book-group .book-grid{margin-top:14px}
+.book-group .book-grid .book-card:nth-child(3n+2) .spine{background:linear-gradient(135deg,var(--lavender-deep),#BCACCC)}
+.book-group .book-grid .book-card:nth-child(3n) .spine{background:linear-gradient(135deg,var(--gold-deep),#CBB697)}
+.book-meta{
+  margin-top:6px;font-size:.82rem;color:var(--ink-3);line-height:1.7;
+  word-break:keep-all;font-variant-numeric:tabular-nums;
+}
+.book-buy-row{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:10px}
+.book-buy{
+  display:inline-flex;align-items:center;gap:4px;margin-top:10px;
+  font-size:.82rem;font-weight:600;color:var(--forest);
+  border-bottom:1px solid var(--gold-soft);padding-bottom:1px;word-break:keep-all;
+}
+.book-buy-row .book-buy{margin-top:0}
+.book-buy svg{flex:none;opacity:.8}
+.book-buy:hover{color:var(--lavender-ink)}
+
+/* 연구논문 목록 */
+.paper-group{min-width:0}
+.sec-head + .paper-group{margin-top:26px}
+.paper-group + .paper-group{margin-top:36px}
+.paper-list{margin-top:14px;border-top:1px solid var(--line-2);list-style:none}
+.paper-list li{
+  display:grid;grid-template-columns:46px minmax(0,1fr);gap:0 14px;
+  padding:14px 2px;border-bottom:1px solid var(--line-2);
+}
+.paper-year{
+  font-size:.86rem;font-weight:600;color:var(--gold-ink);
+  font-variant-numeric:tabular-nums;line-height:1.7;
+}
+.paper-txt{min-width:0}
+.paper-title{
+  display:block;font-family:var(--font-display);font-size:.98rem;
+  line-height:1.65;color:var(--ink);word-break:keep-all;
+}
+.paper-src{display:block;margin-top:3px;font-size:.82rem;color:var(--ink-3);line-height:1.7;word-break:keep-all}
+@media (min-width:720px){.paper-list li{grid-template-columns:54px minmax(0,1fr);padding:15px 2px}}
+
 /* 링크 카드 */
 .link-grid{display:grid;gap:14px;margin-top:26px}
 .link-card{
@@ -2069,7 +2119,7 @@ body::before{
             <li>부모교육 프로그램 및 예비 상담자 교육</li>
           </ul>
           <p class="panel-note">
-            상담심리사 1급(<a href="https://krcpa.or.kr" target="_blank" rel="noopener noreferrer" style="color:var(--forest);font-weight:600;border-bottom:1px solid var(--gold-soft)">한국상담심리학회</a> No. 139)·가족상담전문가 수련감독·1급 부부상담전문가 수퍼바이저 자격과
+            상담심리사 1급(<a href="https://krcpa.or.kr" target="_blank" rel="noopener noreferrer" style="color:var(--forest);font-weight:600;border-bottom:1px solid var(--gold-soft)">한국상담심리학회</a> No. 139)·가족상담전문가 수련감독·1급 부부상담전문가 슈퍼바이저 자격과
             대학·대학원 외래교수 경험을 바탕으로 진행합니다.
           </p>
           <p class="price-pill"><span>개인 슈퍼비전 50분 80,000원</span><span>집단 슈퍼비전 1인 50분 80,000원</span></p>
@@ -2097,7 +2147,7 @@ body::before{
             <li>한국에니어그램교육연구소 전임교수 · 대외협력국장 (2007 ~ 현재)</li>
             <li>사단법인 한국에니어그램인성연구원 소장 (2015 ~ 현재)</li>
             <li>한국에니어그램학회 홍보 및 사업위원장으로 활동</li>
-            <li>저서 『에니어그램 육아 — 말 통하는 부모, 성장하는 아이』, 『한국형 에니어그램 용어사전』</li>
+            <li>공역서 『에니어그램 육아 — 말 통하는 부모, 성장하는 아이』, 공저 『한국형 에니어그램 용어사전』</li>
           </ul>
           <p class="panel-note">
             교육 과정과 일정은 문의 시 안내드립니다. 기관·학교·교회 대상 특강은 주제와 시간을 함께 정해 진행합니다.
