@@ -11,8 +11,8 @@
 <link rel="canonical" href="https://feelcounseling.kr/training.html">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#FBF6ED">
-<link rel="icon" type="image/png" href="assets/emblem.png">
-<link rel="apple-touch-icon" href="assets/emblem.png">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
@@ -2274,6 +2274,75 @@ body::before{
 .col-cta a{color:var(--forest);font-weight:600;border-bottom:1px solid var(--gold-soft)}
 .col-cta a:hover{color:var(--lavender-ink)}
 
+/* ===== 2026-12-14 마무리: Feel 必 엠블럼 로고 ===== */
+.brand img{width:42px;height:42px;object-fit:contain;border-radius:0;background:transparent;padding:0;flex:none}
+.site-header .brand{gap:9px}
+.footer-brand img{width:44px;height:44px;border-radius:9px;background:#FAF6EE;padding:4px;object-fit:contain;flex:none}
+.hero-seal{right:0}
+.hero-seal img{filter:drop-shadow(0 2px 4px rgba(46,38,55,.10))}
+.emblem-ring{inset:-10px}
+
+/* ===== Feel 必 악센트: 컬러 하트 ===== */
+.heart-ico{
+  height:17px;width:auto;flex:none;display:inline-block;
+  vertical-align:-.18em;
+}@media print{.heart-ico{display:none}}
+.sec-num .heart-ico{height:17px;margin-right:1px;opacity:.95}
+.hero-eyebrow .heart-ico{height:21px;vertical-align:middle}
+.col-kicker{
+  display:flex;align-items:center;gap:7px;
+  margin-top:10px;font-size:.82rem;font-weight:600;
+  letter-spacing:.02em;color:var(--rose-ink);
+}
+.col-kicker .heart-ico{height:18px}
+
+/* ===== 상담실 오시는 길 팁 ===== */
+.visit-tips{
+  margin-top:16px;padding:15px 17px;
+  background:var(--paper-2);border:1px solid var(--line-2);
+  border-radius:14px;min-width:0;
+}
+.visit-tips-title{
+  font-family:var(--font-display);font-size:.92rem;font-weight:600;
+  color:var(--forest);margin-bottom:8px;
+}
+.visit-tips ul{list-style:none;display:grid;gap:8px}
+.visit-tips li{
+  position:relative;padding-left:14px;
+  font-size:.86rem;line-height:1.85;color:var(--ink-2);word-break:keep-all;
+}
+.visit-tips li::before{
+  content:"";position:absolute;left:2px;top:10px;
+  width:5px;height:5px;border-radius:50%;background:var(--gold);
+}
+.visit-tips li b{color:var(--forest);font-weight:600}
+.visit-tips li strong{color:var(--ink);font-weight:600}
+
+/* ===== 소장 소개 아래 안내서 링크 ===== */
+.dir-brochure{
+  margin-top:22px;padding-top:18px;border-top:1px solid var(--line-2);
+  font-size:.9rem;line-height:1.8;color:var(--ink-3);word-break:keep-all;
+}
+.dir-brochure a{
+  color:var(--forest);font-weight:600;
+  border-bottom:1px solid var(--gold-soft);white-space:nowrap;
+}
+.dir-brochure a:hover{color:var(--lavender-ink)}
+
+/* ===== 안내서 PDF 버튼 2종 ===== */
+.dl-actions{display:flex;flex-wrap:wrap;gap:10px 12px;flex:1 1 16em;min-width:0;justify-content:flex-end}
+.dl-actions .btn-dl{flex:0 1 auto;min-width:0;justify-content:center;white-space:normal;text-align:center}
+@media (max-width:620px){
+  .dl-box{gap:12px 16px}
+  .dl-actions{flex:1 1 100%;justify-content:stretch}
+  .dl-actions .btn-dl{flex:1 1 100%;padding:12px 16px}
+}
+.btn-dl.is-ghost{
+  background:#FFFDF8;color:var(--forest);
+  border:1px solid rgba(179,156,125,.55);box-shadow:none;
+}
+.btn-dl.is-ghost:hover{background:var(--gold-tint);color:var(--forest-deep)}
+
 </style>
 </head>
 <body>
@@ -2282,7 +2351,7 @@ body::before{
 <header class="site-header" id="top">
   <div class="wrap bar">
     <a class="brand" href="index.html" aria-label="박진윤필가족상담연구소 홈">
-      <img src="assets/emblem.png" width="480" height="449" alt="">
+      <img src="assets/feel-emblem.png" width="720" height="608" alt="">
       <span class="brand-text">
         <span class="brand-name">박진윤필가족상담연구소</span>
         <span class="brand-sub">Dr. Park Feel Family Counseling Center</span>
@@ -2370,10 +2439,16 @@ body::before{
           <span class="dl-t">소장 프로필 및 강의·슈퍼비전 안내서 (A4 2쪽)</span>
           <span class="dl-s">내부 결재·일정 협의에 바로 쓰실 수 있도록 정리한 인쇄용 안내서입니다.</span>
         </span>
-        <a class="btn-dl" href="assets/dr-park-feel-counseling-brochure.pdf" download="박진윤필가족상담연구소-소장프로필-강의슈퍼비전-안내서.pdf" type="application/pdf">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5v11"/><path d="m7.5 10 4.5 4.5L16.5 10"/><path d="M4.5 20.5h15"/></svg>
-          안내서 PDF 내려받기
-        </a>
+        <span class="dl-actions">
+          <a class="btn-dl is-ghost" href="assets/dr-park-feel-counseling-brochure.pdf" target="_blank" rel="noopener" type="application/pdf">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.6 12S6.2 5.9 12 5.9 21.4 12 21.4 12 17.8 18.1 12 18.1 2.6 12 2.6 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+            안내서 바로 보기 (새 창)
+          </a>
+          <a class="btn-dl" href="assets/dr-park-feel-counseling-brochure.pdf" download="박진윤필가족상담연구소_소장프로필_강의슈퍼비전_안내서.pdf" type="application/pdf">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5v11"/><path d="m7.5 10 4.5 4.5L16.5 10"/><path d="M4.5 20.5h15"/></svg>
+            PDF 다운로드
+          </a>
+        </span>
       </div>
 
     </div>
@@ -2619,7 +2694,7 @@ body::before{
     <div class="footer-top">
       <div>
         <div class="footer-brand">
-          <img src="assets/emblem.png" width="480" height="449" alt="">
+          <img src="assets/feel-emblem.png" width="720" height="608" alt="">
           <div>
             <p class="footer-name">박진윤필가족상담연구소</p>
             <p class="footer-en">Dr. Park Feel Family Counseling Center</p>

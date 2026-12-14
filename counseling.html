@@ -11,8 +11,8 @@
 <link rel="canonical" href="https://feelcounseling.kr/counseling.html">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#FBF6ED">
-<link rel="icon" type="image/png" href="assets/emblem.png">
-<link rel="apple-touch-icon" href="assets/emblem.png">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
@@ -2274,6 +2274,75 @@ body::before{
 .col-cta a{color:var(--forest);font-weight:600;border-bottom:1px solid var(--gold-soft)}
 .col-cta a:hover{color:var(--lavender-ink)}
 
+/* ===== 2026-12-14 마무리: Feel 必 엠블럼 로고 ===== */
+.brand img{width:42px;height:42px;object-fit:contain;border-radius:0;background:transparent;padding:0;flex:none}
+.site-header .brand{gap:9px}
+.footer-brand img{width:44px;height:44px;border-radius:9px;background:#FAF6EE;padding:4px;object-fit:contain;flex:none}
+.hero-seal{right:0}
+.hero-seal img{filter:drop-shadow(0 2px 4px rgba(46,38,55,.10))}
+.emblem-ring{inset:-10px}
+
+/* ===== Feel 必 악센트: 컬러 하트 ===== */
+.heart-ico{
+  height:17px;width:auto;flex:none;display:inline-block;
+  vertical-align:-.18em;
+}@media print{.heart-ico{display:none}}
+.sec-num .heart-ico{height:17px;margin-right:1px;opacity:.95}
+.hero-eyebrow .heart-ico{height:21px;vertical-align:middle}
+.col-kicker{
+  display:flex;align-items:center;gap:7px;
+  margin-top:10px;font-size:.82rem;font-weight:600;
+  letter-spacing:.02em;color:var(--rose-ink);
+}
+.col-kicker .heart-ico{height:18px}
+
+/* ===== 상담실 오시는 길 팁 ===== */
+.visit-tips{
+  margin-top:16px;padding:15px 17px;
+  background:var(--paper-2);border:1px solid var(--line-2);
+  border-radius:14px;min-width:0;
+}
+.visit-tips-title{
+  font-family:var(--font-display);font-size:.92rem;font-weight:600;
+  color:var(--forest);margin-bottom:8px;
+}
+.visit-tips ul{list-style:none;display:grid;gap:8px}
+.visit-tips li{
+  position:relative;padding-left:14px;
+  font-size:.86rem;line-height:1.85;color:var(--ink-2);word-break:keep-all;
+}
+.visit-tips li::before{
+  content:"";position:absolute;left:2px;top:10px;
+  width:5px;height:5px;border-radius:50%;background:var(--gold);
+}
+.visit-tips li b{color:var(--forest);font-weight:600}
+.visit-tips li strong{color:var(--ink);font-weight:600}
+
+/* ===== 소장 소개 아래 안내서 링크 ===== */
+.dir-brochure{
+  margin-top:22px;padding-top:18px;border-top:1px solid var(--line-2);
+  font-size:.9rem;line-height:1.8;color:var(--ink-3);word-break:keep-all;
+}
+.dir-brochure a{
+  color:var(--forest);font-weight:600;
+  border-bottom:1px solid var(--gold-soft);white-space:nowrap;
+}
+.dir-brochure a:hover{color:var(--lavender-ink)}
+
+/* ===== 안내서 PDF 버튼 2종 ===== */
+.dl-actions{display:flex;flex-wrap:wrap;gap:10px 12px;flex:1 1 16em;min-width:0;justify-content:flex-end}
+.dl-actions .btn-dl{flex:0 1 auto;min-width:0;justify-content:center;white-space:normal;text-align:center}
+@media (max-width:620px){
+  .dl-box{gap:12px 16px}
+  .dl-actions{flex:1 1 100%;justify-content:stretch}
+  .dl-actions .btn-dl{flex:1 1 100%;padding:12px 16px}
+}
+.btn-dl.is-ghost{
+  background:#FFFDF8;color:var(--forest);
+  border:1px solid rgba(179,156,125,.55);box-shadow:none;
+}
+.btn-dl.is-ghost:hover{background:var(--gold-tint);color:var(--forest-deep)}
+
 </style>
 </head>
 <body>
@@ -2282,7 +2351,7 @@ body::before{
 <header class="site-header" id="top">
   <div class="wrap bar">
     <a class="brand" href="index.html" aria-label="박진윤필가족상담연구소 홈">
-      <img src="assets/emblem.png" width="480" height="449" alt="">
+      <img src="assets/feel-emblem.png" width="720" height="608" alt="">
       <span class="brand-text">
         <span class="brand-name">박진윤필가족상담연구소</span>
         <span class="brand-sub">Dr. Park Feel Family Counseling Center</span>
@@ -2660,7 +2729,7 @@ body::before{
   <section class="sec-tight" id="process" aria-labelledby="processTitle">
     <div class="wrap">
       <div class="sec-head reveal">
-        <p class="sec-num">07 — Process</p>
+        <p class="sec-num"><img class="heart-ico" src="assets/emblem.png" width="480" height="449" alt="">07 — Process</p>
         <h2 id="processTitle">상담은 이렇게 진행됩니다</h2>
         <p class="sec-desc">
           처음 오시는 길이 낯설지 않도록, 네 단계로 안내드립니다.
@@ -2697,7 +2766,7 @@ body::before{
   <section class="sec-tight sec-alt" id="faq" aria-labelledby="faqTitle">
     <div class="wrap">
       <div class="sec-head reveal">
-        <p class="sec-num">08 — FAQ</p>
+        <p class="sec-num"><img class="heart-ico" src="assets/emblem.png" width="480" height="449" alt="">08 — FAQ</p>
         <h2 id="faqTitle">처음 상담을 앞두고 자주 묻는 질문</h2>
       </div>
 
@@ -2705,22 +2774,24 @@ body::before{
         <details name="faq" open>
           <summary>
             <span class="q-mark">Q</span>
-            가족이나 배우자, 아이가 상담을 거부하는데 혼자 먼저 가도 되나요?
+            부부·가족 상담을 생각 중인데, 한쪽만 마음이 내키지 않을 때는 어떻게 하나요?
             <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
           </summary>
           <div class="answer">
-            <p>가족·부부·청소년 상담이라도 한 분이 먼저 오셔서 답답한 마음을 풀고, 관계를 다르게 바라보는 것만으로도 큰 변화의 시작이 됩니다. 다른 가족을 억지로 설득하거나 강요하지 마시고, 편안하게 혼자 먼저 방문해 주셔도 충분히 많은 도움을 받으실 수 있습니다.</p>
+            <p>관계의 어려움은 한 사람이 먼저 마음을 내어 움직일 때부터 실마리가 보이기도 합니다. 먼저 오실 수 있는 분이 단독으로 시작해 현재 상황을 함께 살펴본 뒤, 가족이 함께할 시점과 방법을 차분히 의논해 정합니다.</p>
+            <p>자녀나 배우자가 아직 마음이 내키지 않으실 때도 억지로 설득하시기보다, 편안하게 먼저 오셔서 이야기를 나눠 주세요.</p>
           </div>
         </details>
 
         <details name="faq">
           <summary>
             <span class="q-mark">Q</span>
-            상담 중에 무슨 말을 해야 할지 모르거나 말이 잘 안 나오면 어쩌죠?
+            처음 가면 무엇부터 이야기해야 하나요?
             <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
           </summary>
           <div class="answer">
-            <p>처음부터 이야기를 논리정연하게 정리해 오실 필요는 전혀 없습니다. 침묵 역시 상담의 자연스럽고 소중한 과정입니다. 떠오르는 단어 몇 개나 차 한 잔의 여백 속에서 소장이 차분하게 마음에 귀 기울이며 함께 길을 찾아갑니다.</p>
+            <p>정해진 순서나 미리 정리된 말이 없으셔도 괜찮습니다. 요즘 가장 마음이 무거운 일이나 자주 떠오르는 고민 한 가지만 편하게 꺼내 주셔도 함께 이야기를 풀어가며 방향을 잡습니다.</p>
+            <p>처음의 침묵도 상담의 자연스러운 과정이니, 편안한 마음으로 오셔도 됩니다.</p>
           </div>
         </details>
 
@@ -2733,6 +2804,17 @@ body::before{
           <div class="answer">
             <p>상담에서 나눈 이야기와 기록은 한국상담심리학회 윤리규정에 따라 비밀로 지켜지며, 내담자의 동의 없이 가족이나 직장, 학교에 알리지 않습니다. 다만 생명과 안전이 위협받는 경우처럼 법과 윤리규정이 정한 예외가 있으며, 그 내용은 첫 상담에서 자세히 안내드립니다.</p>
             <p><a href="policy.html#ethics" style="color:var(--forest);font-weight:600;border-bottom:1px solid var(--gold-soft)">상담 이용 규정 · 상담 윤리 및 비밀보장 전체 보기 →</a></p>
+          </div>
+        </details>
+
+        <details name="faq">
+          <summary>
+            <span class="q-mark">Q</span>
+            비대면(Zoom) 상담도 대면 상담과 같은 깊이로 진행되나요?
+            <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="answer">
+            <p>네, 1:1 화상 연결을 통해 말의 결이나 표정을 살피며 차분히 나눕니다. 혼자 계실 수 있는 조용한 공간과 안정적인 인터넷만 준비해 주시면, 집에서도 연구실과 같은 밀도로 대화를 이어가실 수 있습니다.</p>
           </div>
         </details>
       </div>
@@ -2885,7 +2967,7 @@ body::before{
     <div class="footer-top">
       <div>
         <div class="footer-brand">
-          <img src="assets/emblem.png" width="480" height="449" alt="">
+          <img src="assets/feel-emblem.png" width="720" height="608" alt="">
           <div>
             <p class="footer-name">박진윤필가족상담연구소</p>
             <p class="footer-en">Dr. Park Feel Family Counseling Center</p>
