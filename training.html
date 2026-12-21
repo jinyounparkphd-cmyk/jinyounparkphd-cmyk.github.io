@@ -1759,7 +1759,8 @@ body::before{
 /* ============================================================
    하위 페이지 · 메뉴 활성 표시 (기존 팔레트·폰트만 사용)
    ============================================================ */
-.wrap[id],#enneagram-programs{scroll-margin-top:calc(var(--header-h) + env(safe-area-inset-top,0px) + 16px)}
+.wrap[id]{scroll-margin-top:calc(var(--header-h) + env(safe-area-inset-top,0px) + 16px)}
+#enneagram-programs{scroll-margin-top:calc(var(--header-h) + env(safe-area-inset-top,0px) + 40px)}
 
 .nav a[aria-current="page"],.nav a[aria-current="true"]{color:var(--forest);font-weight:600}
 .nav a[aria-current="page"]::after,.nav a[aria-current="true"]::after{transform:scaleX(1)}
