@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>전문가교육 — 상담자 슈퍼비전·에니어그램 교육·기관 의뢰 | 박진윤필가족상담연구소</title>
-<meta name="description" content="상담자 개인·집단 슈퍼비전(50분 80,000원), 한국형에니어그램 교육과 특강, 기관·학교 교육 의뢰 절차 안내. 소장 프로필·강의·슈퍼비전 안내서 PDF 내려받기. 박진윤필가족상담연구소, 문의 010-5965-3175.">
-<meta name="keywords" content="상담자 슈퍼비전, 에니어그램 교육, 에니어그램 특강, 기관 교육, 부모교육, 교직원 연수, 박진윤">
+<meta name="description" content="상담자 개인·집단 슈퍼비전(50분 80,000원), 한국에니어그램교육연구소 일반강사 과정(총 30시간), 8주 부모교육 프로그램(총 16시간), 한국형에니어그램 교육·특강과 기관·학교 교육 의뢰 절차 안내. 소장 프로필·강의·슈퍼비전 안내서 PDF 내려받기. 박진윤필가족상담연구소, 문의 010-5965-3175.">
+<meta name="keywords" content="상담자 슈퍼비전, 에니어그램 교육, 한국에니어그램교육연구소 일반강사 과정, 에니어그램 일반강사, 에니어그램 특강, 8주 부모교육, 부모교육 프로그램, 기관 교육, 교직원 연수, 박진윤">
 <meta name="author" content="박진윤">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://feelcounseling.kr/training.html">
@@ -19,7 +19,7 @@
 <meta property="og:site_name" content="박진윤필가족상담연구소">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="전문가교육 — 상담자 슈퍼비전·에니어그램 교육 | 박진윤필가족상담연구소">
-<meta property="og:description" content="상담자를 기르고, 기관과 학교의 관계 문화를 함께 설계합니다. 슈퍼비전 50분 80,000원, 에니어그램 교육·특강.">
+<meta property="og:description" content="상담자를 기르고, 기관과 학교의 관계 문화를 함께 설계합니다. 슈퍼비전 50분 80,000원, 한국에니어그램 일반강사 과정(30시간)·8주 부모교육·에니어그램 특강.">
 <meta property="og:url" content="https://feelcounseling.kr/training.html">
 <meta property="og:image" content="https://feelcounseling.kr/assets/room-hero-ghibli-v2.jpg">
 <meta property="og:image:alt" content="햇살이 드는 상담실 풍경을 수채화로 그린 그림">
@@ -27,7 +27,7 @@
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="전문가교육 — 상담자 슈퍼비전·에니어그램 교육 | 박진윤필가족상담연구소">
-<meta name="twitter:description" content="상담자를 기르고, 기관과 학교의 관계 문화를 함께 설계합니다. 슈퍼비전 50분 80,000원, 에니어그램 교육·특강.">
+<meta name="twitter:description" content="상담자를 기르고, 기관과 학교의 관계 문화를 함께 설계합니다. 슈퍼비전 50분 80,000원, 한국에니어그램 일반강사 과정(30시간)·8주 부모교육·에니어그램 특강.">
 <meta name="twitter:image" content="https://feelcounseling.kr/assets/room-hero-ghibli-v2.jpg">
 
 <style>
@@ -1759,7 +1759,7 @@ body::before{
 /* ============================================================
    하위 페이지 · 메뉴 활성 표시 (기존 팔레트·폰트만 사용)
    ============================================================ */
-.wrap[id]{scroll-margin-top:calc(var(--header-h) + env(safe-area-inset-top,0px) + 16px)}
+.wrap[id],#enneagram-programs{scroll-margin-top:calc(var(--header-h) + env(safe-area-inset-top,0px) + 16px)}
 
 .nav a[aria-current="page"],.nav a[aria-current="true"]{color:var(--forest);font-weight:600}
 .nav a[aria-current="page"]::after,.nav a[aria-current="true"]::after{transform:scaleX(1)}
@@ -1805,6 +1805,40 @@ body::before{
 .detail .lead{margin-top:14px;color:var(--ink-2);font-size:.98rem;line-height:1.9;word-break:keep-all}
 .detail .panel-list{margin-top:22px}
 .detail .panel-note{margin-top:20px}
+.detail .panel-list a{color:var(--forest);font-weight:600;border-bottom:1px solid var(--gold-soft)}
+.detail .panel-list a:hover{color:var(--lavender-ink)}
+
+/* ===== 교육 프로그램 카드 2종 (일반강사 과정·8주 부모교육) ===== */
+.program-grid{display:grid;gap:16px;margin-top:24px}
+@media (min-width:820px){.program-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.program-card{display:flex;min-width:0}
+.program-card .detail{display:flex;flex-direction:column;flex:1}
+.program-card .p-body{flex:1;min-width:0}
+.program-card .p-kicker{
+  display:inline-flex;align-items:center;gap:7px;align-self:flex-start;
+  padding:5px 12px;border-radius:999px;
+  background:var(--lavender-tint);border:1px solid rgba(158,143,178,.30);
+  color:var(--lavender-ink);font-size:.74rem;font-weight:600;letter-spacing:.02em;
+  line-height:1.45;word-break:keep-all;
+}
+.program-card.is-parent .p-kicker{background:var(--rose-tint);border-color:rgba(196,154,165,.38);color:var(--rose-ink)}
+.program-card .p-kicker::before{content:"";width:5px;height:5px;border-radius:50%;background:currentColor;flex:none}
+.program-card h3{margin-top:13px;font-size:clamp(1.12rem,3vw,1.36rem)}
+.program-card .lead strong{color:var(--ink);font-weight:600}
+.program-card .curriculum{margin-top:20px;display:grid;gap:8px}
+.program-card .curriculum li{
+  display:flex;align-items:baseline;justify-content:space-between;gap:12px;
+  padding:9px 14px;border-radius:12px;
+  background:var(--cream-2);border:1px solid var(--line-2);
+  font-size:.9rem;color:var(--ink-2);line-height:1.55;word-break:keep-all;
+}
+.program-card .curriculum li b{font-weight:600;color:var(--ink)}
+.program-card .curriculum li span{flex:none;font-weight:600;color:var(--forest);font-variant-numeric:tabular-nums;white-space:nowrap}
+.program-card .curriculum li.is-total{background:var(--lavender-tint);border-color:rgba(158,143,178,.30);color:var(--lavender-ink)}
+.program-card .curriculum li.is-total b,
+.program-card .curriculum li.is-total span{color:var(--lavender-ink)}
+.program-card .panel-list{margin-top:16px}
+.program-card .price-pill{margin-top:22px;align-self:flex-start}
 .detail-card{
   background:var(--card);border:1px solid var(--line-2);border-radius:var(--radius);
   padding:clamp(22px,4vw,34px);box-shadow:var(--shadow-sm);min-width:0;
@@ -2405,7 +2439,8 @@ body::before{
       <p class="page-lead">
         <strong>상담자를 기르고, 기관과 학교의 관계 문화를 함께 설계합니다.</strong><br>
         상담심리사 1급·수련감독 경험을 바탕으로 예비·현장 상담자의 사례를 함께 읽고,
-        기관과 학교를 위한 에니어그램·의사소통·가족 이해 교육을 진행합니다.
+        기관과 학교를 위한 에니어그램·의사소통·가족 이해 교육을 진행합니다.<br>
+        한국에니어그램교육연구소 일반강사 과정(총 30시간)과 8주 부모교육 프로그램도 함께 진행합니다.
       </p>
 
       <div class="hero-actions">
@@ -2420,6 +2455,7 @@ body::before{
       <div class="page-chips" aria-label="이 페이지의 목차">
         <a href="#supervision">상담자 슈퍼비전</a>
         <a href="#enneagram">에니어그램 교육</a>
+        <a href="#enneagram-programs">일반강사 과정·부모교육</a>
         <a href="#institutions">기관·학교 의뢰</a>
         <a href="#brochure">안내서 PDF</a>
         <a href="#contact">교육 문의</a>
@@ -2472,7 +2508,7 @@ body::before{
             <li>상담사·수련생을 위한 개인·집단 슈퍼비전 (대면 · 줌 비대면)</li>
             <li>사례개념화, 상담 개입 및 윤리적 쟁점 자문</li>
             <li>기관·학교·교회 대상 에니어그램·의사소통 특강</li>
-            <li>부모교육 프로그램 및 예비 상담자 교육</li>
+            <li>예비 상담자·부모 교육 — <a href="#enneagram-programs">한국에니어그램 일반강사 과정 · 8주 부모교육 프로그램</a></li>
           </ul>
           <p class="panel-note">
             상담심리사 1급(<a href="https://krcpa.or.kr" target="_blank" rel="noopener noreferrer" style="color:var(--forest);font-weight:600;border-bottom:1px solid var(--gold-soft)">한국상담심리학회</a> No. 139)·가족상담전문가 수련감독·1급 부부상담전문가 슈퍼바이저 자격과
@@ -2509,6 +2545,61 @@ body::before{
             교육 과정과 일정은 문의 시 안내드립니다. 기관·학교·교회 대상 특강은 주제와 시간을 함께 정해 진행합니다.
           </p>
         </div>
+      </div>
+
+      <div class="sec-head reveal" id="enneagram-programs" style="margin-top:38px">
+        <p class="sec-num">Programs</p>
+        <h2 style="font-size:clamp(1.2rem,3.6vw,1.55rem)">교육 프로그램</h2>
+        <p class="sec-desc">
+          한국에니어그램교육연구소 일반강사 과정과 8주 부모교육 프로그램을 소장이 직접 진행합니다.
+        </p>
+      </div>
+
+      <div class="program-grid">
+        <article class="detail-card program-card reveal">
+          <div class="detail">
+            <p class="p-kicker">자격 취득 과정 · 총 30시간</p>
+            <div class="p-body">
+              <h3>한국에니어그램교육연구소 일반강사 과정</h3>
+              <p class="lead">
+                한국에니어그램교육연구소 전문강사인 소장이 직접 진행합니다.
+                1~3단계와 검사지 교육을 모두 이수하면 한국에니어그램교육연구소
+                <strong>일반강사 자격</strong>을 취득할 수 있습니다.
+              </p>
+              <ul class="curriculum" aria-label="일반강사 과정 구성">
+                <li><b>1단계</b><span>9시간</span></li>
+                <li><b>2단계</b><span>9시간</span></li>
+                <li><b>3단계</b><span>9시간</span></li>
+                <li><b>검사지 교육</b><span>3시간</span></li>
+                <li class="is-total"><b>총 이수 시간</b><span>30시간</span></li>
+              </ul>
+            </div>
+            <p class="price-pill"><span>일정·수강료 문의</span><span>010-5965-3175</span></p>
+          </div>
+        </article>
+
+        <article class="detail-card program-card is-parent reveal">
+          <div class="detail">
+            <p class="p-kicker">8주 과정 · 총 16시간</p>
+            <div class="p-body">
+              <h3>8주 부모교육 프로그램</h3>
+              <p class="lead">
+                주 1회 2시간씩 8주 동안 진행합니다.
+                자녀의 기질과 성격을 이해하고, 부모-자녀 사이의 의사소통과 가족 관계를 함께 돌봅니다.
+              </p>
+              <ul class="curriculum" aria-label="부모교육 프로그램 진행">
+                <li><b>진행 방식</b><span>주 1회 2시간 · 8주</span></li>
+                <li><b>총 시간</b><span>16시간</span></li>
+              </ul>
+              <ul class="panel-list" aria-label="부모교육 프로그램 내용">
+                <li>자녀의 기질·성격 이해</li>
+                <li>부모-자녀 의사소통</li>
+                <li>가족 관계 돌봄</li>
+              </ul>
+            </div>
+            <p class="price-pill"><span>일정·수강료 문의</span><span>010-5965-3175</span></p>
+          </div>
+        </article>
       </div>
     </div>
   </section>
