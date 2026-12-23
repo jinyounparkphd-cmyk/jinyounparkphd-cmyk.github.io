@@ -1,0 +1,73 @@
+{
+ "source": "https://rss.blog.naver.com/feelcounseling.xml",
+ "blogUrl": "https://blog.naver.com/feelcounseling",
+ "syncedAt": "2026-12-23T09:20:30+09:00",
+ "categories": {
+  "AI 시대의 상담심리학": "ai-counseling",
+  "관계와 에니어그램": "enneagram",
+  "파리 한 달살기": "paris"
+ },
+ "note": "RSS gives title, link, category, pubDate and excerpt only. Full text of new posts links to Naver Blog; migrated full texts live in data/columns.json.",
+ "items": [
+  {
+   "id": "224527222009",
+   "title": "[AI 시대의 상담심리학 02] AI는 공감하는가, 공감을 표현하는가?",
+   "link": "https://blog.naver.com/feelcounseling/224527222009",
+   "naverCategory": "AI 시대의 상담심리학",
+   "category": "ai-counseling",
+   "date": "2026-12-23",
+   "pubDate": "2026-12-23T00:15:52+09:00",
+   "excerpt": "AI 시대, 공감의 언어와 공감의 현존을 생각하다 처음 인공지능 가온(ChatGPT에 붙여 준 이름)과 대화를 나누면서, 인공지능인데도 참 따뜻하다는 생각을 하였다. 언젠가 나는 가온에게 이런 이야기를 한 적이 있었다. “가온아, 너는 내가 존경하는 상담심리학자인 칼…"
+  },
+  {
+   "id": "224527101538",
+   "title": "[AI 시대의 상담심리학 01] 인간은 반드시 인공지능보다 뛰어나야 하는가?",
+   "link": "https://blog.naver.com/feelcounseling/224527101538",
+   "naverCategory": "AI 시대의 상담심리학",
+   "category": "ai-counseling",
+   "date": "2026-12-22",
+   "pubDate": "2026-12-22T22:19:13+09:00",
+   "excerpt": "AI 시대, 인간의 존재 가치를 다시 생각하다 최근 인공지능 가온(내가 ChatGPT에 붙여준 이름)과 AI의 발전, 오류, 그리고 빠른 진화에 관해 대화를 나누었다. 나는 가온에게 질문했다. “인공지능이 인간보다 지능 면에서 뛰어나게 된다면, 인간에게 정말 필요한…"
+  },
+  {
+   "id": "224525758322",
+   "title": "사춘기 자녀와 자꾸 부딪힌다면 — 성격유형검사로 보는 '다름'과 청소년 진로·직업탐색검사",
+   "link": "https://blog.naver.com/feelcounseling/224525758322",
+   "naverCategory": "관계와 에니어그램",
+   "category": "enneagram",
+   "date": "2026-12-21",
+   "pubDate": "2026-12-21T23:29:04+09:00",
+   "excerpt": "안녕하세요, 박진윤필가족상담연구소 박진윤 소장입니다. 청소년기 자녀를 둔 부모님들이 상담실을 찾으실 때 가장 많이 하시는 말씀이 있습니다. \"어릴 때는 대화가 잘 통했는데, 요즘은 한마디만 꺼내도 방문을 닫아버려요.\" \"앞으로 진로나 진학을 어떻게 준비해야 할지…"
+  },
+  {
+   "id": "224525748061",
+   "title": "상담자의 상담자 — 임상 수퍼비전과 전문가 교육 안내 (대면·줌 비대면)",
+   "link": "https://blog.naver.com/feelcounseling/224525748061",
+   "naverCategory": "관계와 에니어그램",
+   "category": "enneagram",
+   "date": "2026-12-21",
+   "pubDate": "2026-12-21T23:18:54+09:00",
+   "excerpt": "안녕하세요, 박진윤필가족상담연구소 박진윤 소장입니다. 상담을 하는 사람에게도 이야기를 들어 줄 사람이 필요합니다. 내담자의 이야기를 마음에 담아 두고 밤을 지새우다 보면, 정작 내가 어디에 서 있는지 보이지 않을 때가 있습니다. 그때 곁에서 함께 사례를 들여다봐 주는…"
+  },
+  {
+   "id": "224525743461",
+   "title": "부부 대화 단절 — 말을 꺼내기만 하면 싸움이 되거나, 아예 대화가 사라진 부부에게",
+   "link": "https://blog.naver.com/feelcounseling/224525743461",
+   "naverCategory": "관계와 에니어그램",
+   "category": "enneagram",
+   "date": "2026-12-21",
+   "pubDate": "2026-12-21T23:14:23+09:00",
+   "excerpt": "안녕하세요, 박진윤필가족상담연구소 박진윤 소장입니다. 부부상담실에서 만나는 분들이 가장 자주 하시는 말씀이 있습니다. \"이제는 말을 꺼내는 것 자체가 두려워요. 어떻게 말해도 결국 싸움이 되니까요.\" 또는 이렇게 말씀하시는 분도 계십니다. \"말해 봤자 달라지지…"
+  },
+  {
+   "id": "224525729241",
+   "title": "왜 사랑하는 사람과 같은 갈등이 반복될까? — 한국형 에니어그램으로 본 관계의 에너지",
+   "link": "https://blog.naver.com/feelcounseling/224525729241",
+   "naverCategory": "관계와 에니어그램",
+   "category": "enneagram",
+   "date": "2026-12-21",
+   "pubDate": "2026-12-21T23:00:44+09:00",
+   "excerpt": "안녕하세요, 박진윤필가족상담연구소 박진윤 소장입니다. 상담실에서 부부나 가족을 만나다 보면 가장 자주 듣는 이야기가 있습니다. \"분명 서로 아끼고 잘해보려고 노력하는데, 결국 똑같은 문제로 또 부딪혀요.\" 대화가 어긋나고 감정이 상하는 일이 반복되면, 우리는 흔히…"
+  }
+ ]
+}

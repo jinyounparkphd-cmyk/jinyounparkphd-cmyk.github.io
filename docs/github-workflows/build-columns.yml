@@ -1,0 +1,48 @@
+name: Build columns page
+
+# data/columns.json(또는 columns.html의 틀이 되는 research.html)이 바뀌면 columns.html을 다시 만든다.
+on:
+  push:
+    paths:
+      - 'data/columns.json'
+      - 'scripts/build_columns.py'
+      - 'research.html'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build columns.html
+        run: python3 scripts/build_columns.py
+
+      - name: Commit columns.html (if changed)
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898288+github-actions[bot]@users.noreply.github.com"
+          git add columns.html
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "columns.html is up to date."
+          else
+            git commit -m "칼럼방: data/columns.json 변경으로 columns.html 재생성"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Request GitHub Pages build
+        if: steps.commit.outputs.changed == 'true'
+        continue-on-error: true
+        run: |
+          curl -sS -X POST \
+            -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/pages/builds"
