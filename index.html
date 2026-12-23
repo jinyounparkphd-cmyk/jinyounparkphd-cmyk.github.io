@@ -1784,6 +1784,8 @@ body::before{
 }
 .mobile-bar .kk svg{width:12px;height:12px;display:block}
 .mobile-bar a.is-kakao{background:#FFF8DE}
+.mobile-bar a.is-blog{background:#ECF7F0}
+.nb-mark{display:block;flex:none}
 /* 네이버 플레이스 마크 */
 .nv-mark{display:block;flex:none}
 .contact-card .contact-line.is-naver .ico{background:#E9F8F0}
@@ -1846,14 +1848,25 @@ body{font-weight:400}
   .brand-name{font-size:1rem}
   .menu-btn{width:38px;height:38px;border-radius:11px}
   .mobile-bar{box-shadow:0 -4px 18px -14px rgba(74,58,107,.42)}
-  .mobile-bar a{padding:9px 6px;min-height:48px;font-size:.84rem;gap:6px}
-  .mobile-bar a.primary{flex:1.45}
-  .mobile-bar .bar-label small{font-size:.64rem}
+  .mobile-bar a{padding:9px 4px;min-height:48px;font-size:.84rem;gap:5px;flex:1 1 0;min-width:0}
+  .mobile-bar a.primary{flex:1.42}
+  .mobile-bar .bar-label small{font-size:.62rem}
   body{padding-bottom:calc(50px + env(safe-area-inset-bottom) + 8px)}
   section[id],main,.wrap[id]{scroll-margin-top:calc(var(--header-h) + env(safe-area-inset-top,0px) + 10px)}
   .hero{padding-top:clamp(14px,3.4vw,26px)}
   .hero h1{font-size:clamp(1.56rem,6.4vw,2rem);line-height:1.4;margin-top:10px}
   .hero-lead{margin-top:12px;font-size:.98rem;line-height:1.78}
+}
+@media (max-width:379.98px){
+  .mobile-bar a{padding:9px 2px;font-size:.78rem;gap:4px}
+  .mobile-bar a.primary{flex:1.5}
+  .mobile-bar .bar-label small{font-size:.6rem}
+}
+@media (max-width:339.98px){
+  .mobile-bar a{padding:9px 2px;font-size:.72rem;gap:3px}
+  .mobile-bar .bar-label small{display:none}
+  .mobile-bar .kk{width:17px;height:17px}
+  .mobile-bar .kk svg{width:10px;height:10px}
 }
 
 /* ── 맨 위로 가기: 모바일 하단 바(네이버 플레이스 버튼) 위에 띄워 겹치지 않게 ── */
@@ -1895,7 +1908,7 @@ body{font-weight:400}
   background:var(--paper-3);
   box-shadow:0 0 0 8px var(--card), 0 0 0 9px rgba(179,156,125,.42), 0 30px 56px -34px rgba(62,48,84,.50);
 }
-.hero-arch img{width:100%;height:100%;object-fit:cover;object-position:center;border-radius:inherit}
+.hero-arch img{width:100%;height:100%;object-fit:cover;object-position:5% center;border-radius:inherit}
 .ai-badge{
   position:absolute;right:10px;bottom:10px;
   display:inline-flex;align-items:center;
@@ -1970,6 +1983,27 @@ body{font-weight:400}
   .hero-actions .btn-primary{width:auto;min-width:250px}
   .pillars{gap:14px;margin-top:32px}
   .fg-steps{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .hero-arch{width:calc(100% + 24px);max-width:none;margin-inline:-12px}
+}
+
+/* ── 2026-12-24 첫 화면 개편: 아치 확대·머리 여백, 모바일 버튼 위치, 블로그 타일 ── */
+@media (max-width:759.98px){
+  /* 히어로 블록을 한 줄로 펼쳐 '상담 안내 및 예약' 버튼을 세 갈래 카드 뒤로 보낸다 */
+  .hero > .wrap{display:flex;flex-direction:column;position:relative;z-index:1}
+  .hero-grid{display:contents}
+  .hero-head{order:1}
+  .hero-art{order:2;margin-top:24px}
+  .hero-director{order:3;margin-top:24px}
+  .hero > .wrap > .pillars{order:4;margin-top:38px}
+  .hero > .wrap > .pillar-motto{order:5}
+  .hero-actions{order:6;margin-top:22px}
+  .hero > .wrap > .first-guide{order:7}
+  .hero > .wrap > .hero-badges{order:8}
+  .hero > .wrap > .hero-facts{order:9}
+  .hero h1{margin-top:18px}
+  /* 아치를 좌우로 조금 더 키우고, 윗곡선을 완만한 반타원으로 바꿔 두 사람 머리가 곡선 안에 들어오게 */
+  .hero-art .hero-arch{width:calc(100% + 20px);max-width:none;margin-inline:-10px;aspect-ratio:16/11.3;border-radius:50% 50% 24px 24px / 50% 50% 24px 24px}
+  .hero-arch img{object-position:14% center}
 }
 
 /* ── 칼럼방 미리보기 (index) ── */
@@ -2724,7 +2758,6 @@ body{font-weight:400}
     <div class="wrap">
       <div class="hero-grid">
         <div class="hero-head">
-          <p class="eyebrow hero-eyebrow"><img class="heart-ico" src="assets/feel-emblem-mark.png" width="480" height="293" alt="">Since 2016 · Namyangju</p>
           <h1 id="heroTitle">
             <span>마음이 머무는 자리,</span>
             <span><em>가족</em>이 다시 서로를 만나는 곳</span>
@@ -3881,6 +3914,10 @@ body{font-weight:400}
   <a class="is-kakao" href="https://pf.kakao.com/_mNFxmX/chat" target="_blank" rel="noopener noreferrer" aria-label="카카오톡 채널로 상담 문의하기 (새 창)">
     <span class="kk" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.2C6.7 3.2 2.4 6.5 2.4 10.6c0 2.6 1.6 4.9 4.1 6.3l-1 3.6c-.1.3.2.5.5.4l4.2-2.8c.6.1 1.2.1 1.8.1 5.3 0 9.6-3.3 9.6-7.6S17.3 3.2 12 3.2Z"/></svg></span>
     카톡
+  </a>
+  <a class="is-blog" href="https://blog.naver.com/feelcounseling" target="_blank" rel="noopener noreferrer" aria-label="네이버 블로그 칼럼 보기 (새 창)">
+    <svg class="nb-mark" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5.4" fill="#03C75A"/><path fill="#fff" fill-rule="evenodd" d="M6.4 4.2h3.1v6c.8-1.1 2.1-1.7 3.6-1.7 3 0 5.1 2.3 5.1 5.3s-2.1 5.3-5.1 5.3c-1.5 0-2.8-.6-3.6-1.7v1.4h-3.1V4.2Zm5.9 6.6c-1.7 0-2.8 1.2-2.8 2.9s1.1 2.9 2.8 2.9 2.8-1.2 2.8-2.9-1.1-2.9-2.8-2.9Z"/></svg>
+    블로그
   </a>
   <a href="https://m.place.naver.com/place/2079517069/home" target="_blank" rel="noopener">
     <svg class="nv-mark" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5.4" fill="#03C75A"/><path fill="#fff" transform="translate(3.84 3.84) scale(.68)" d="M16.273 12.845 7.376 0H0v24h7.726V11.156L16.624 24H24V0h-7.727v12.845Z"/></svg>
